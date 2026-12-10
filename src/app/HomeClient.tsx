@@ -82,6 +82,7 @@ export default function HomeClient({
       setScrollProgress(progress);
     };
 
+    handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -101,7 +102,7 @@ export default function HomeClient({
     <div className="text-slate-900 font-body overflow-x-hidden">
       
       {/* ================= FULL SURFACE FLAVOR HERO SECTION ================= */}
-      <section className="relative h-screen w-full flex flex-col justify-between pt-20 pb-8 px-4 md:px-8 bg-gradient-to-t from-[#FF1D8E] via-[#FF5E97] to-[#FDE047] transition-all duration-700 text-white snap-start snap-always">
+      <section className="relative h-screen w-full flex flex-col justify-between pt-20 pb-8 px-4 md:px-8 bg-gradient-to-t from-[#FF1D8E] via-[#FF5E97] to-[#FDE047] transition-all duration-700 text-white">
         
         {/* Subtle Center Radial Glow Overlay */}
         <div 
