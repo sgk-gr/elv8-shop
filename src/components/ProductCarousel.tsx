@@ -5,7 +5,6 @@ import { ChevronLeft, ChevronRight, ShoppingCart, Heart, MapPin } from "lucide-r
 import { useRef } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { useCart } from "@/context/CartContext";
 import { useFavorites } from "@/context/FavoritesContext";
 
 import { useTranslation } from "@/context/LanguageContext";
@@ -19,7 +18,6 @@ interface ProductCarouselProps {
 }
 
 function ProductAqaCard({ product }: { product: WooProduct }) {
-    const { addItem, setIsCartOpen } = useCart();
     const { isFavorite, toggleFavorite } = useFavorites();
     const { language } = useTranslation();
     const isEl = language === "el";
@@ -36,8 +34,7 @@ function ProductAqaCard({ product }: { product: WooProduct }) {
 
     const handleAddToCart = (e: React.MouseEvent) => {
         e.stopPropagation();
-        addItem(product, 1);
-        setIsCartOpen(true);
+        router.push(`/product/${product.id}`);
     };
 
     const handleToggleFavorite = (e: React.MouseEvent) => {
