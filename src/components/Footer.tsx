@@ -174,8 +174,8 @@ export default function Footer() {
                                 <MapPin className="w-5 h-5 flex-shrink-0 mt-0.5 text-[#FF1D8E]" />
                                 <div className="text-sm text-white/60 text-left">
                                     <p className="font-semibold text-white/90">ELV8 Ι.Κ.Ε.</p>
-                                    <p>Καστριώτη Γεωργίου 2-4</p>
-                                    <p>Τ.Κ. 11476, Αθήνα, Ελλάδα</p>
+                                    <p>ΑΛΕΞΑΝΔΡΟΥΠΟΛΕΩΣ 20</p>
+                                    <p>Τ.Κ. 11527, Αθήνα, Ελλάδα</p>
                                 </div>
                             </li>
                             <li className="flex items-center gap-3 justify-center md:justify-start">
@@ -222,7 +222,7 @@ export default function Footer() {
                             <span className="block font-bold text-white uppercase tracking-wider text-[11px] mb-1">
                                 {isEl ? "Έδρα & Επικοινωνία" : "Headquarters"}
                             </span>
-                            <p>Καστριώτη Γεωργίου 2-4, 11476 Αθήνα</p>
+                            <p>ΑΛΕΞΑΝΔΡΟΥΠΟΛΕΩΣ 20, 11527 Αθήνα</p>
                             <p className="text-white/50">Τηλ: +30 6980273388</p>
                         </div>
                     </div>
