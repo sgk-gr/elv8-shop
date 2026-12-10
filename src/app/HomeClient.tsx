@@ -373,39 +373,6 @@ export default function HomeClient({
 
 
 
-      {/* ================= TESTIMONIALS SECTION ================= */}
-      <section className="w-full bg-white py-20 md:py-28">
-        <div className="container mx-auto px-6 md:px-12">
-          <div className="text-center mb-14">
-            <p className="text-[11px] font-black tracking-[0.3em] text-[#FF1D8E] uppercase mb-3">{t("home.testimonials.title")}</p>
-            <h2 className="text-3xl md:text-5xl font-black text-slate-900 tracking-tight whitespace-pre-line">{t("home.testimonials.subtitle")}</h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {[
-              { name: "Alex K.", handle: "@alexk_fit", text: t("home.review.alex.text"), stars: 5, flavor: "Strawberry Lemon" },
-              { name: "Maria P.", handle: "@mariap", text: t("home.review.maria.text"), stars: 5, flavor: "Green Apple" },
-              { name: "Nikos T.", handle: "@nikostrains", text: t("home.review.nikos.text"), stars: 5, flavor: "Strawberry Lemon" },
-            ].map((review) => (
-              <div key={review.name} className="bg-slate-50 p-7 flex flex-col gap-4 border border-slate-100">
-                <div className="flex gap-0.5">
-                  {[...Array(review.stars)].map((_, i) => (
-                    <span key={i} className="text-[#FF1D8E] text-base">★</span>
-                  ))}
-                </div>
-                <p className="text-slate-700 text-sm leading-relaxed font-medium">"{review.text}"</p>
-                <div className="flex items-center justify-between mt-auto pt-4 border-t border-slate-200">
-                  <div>
-                    <p className="text-slate-900 font-black text-sm">{review.name}</p>
-                    <p className="text-slate-400 text-xs">{review.handle}</p>
-                  </div>
-                  <span className="text-[10px] font-bold tracking-widest text-[#FF1D8E] uppercase bg-pink-50 px-2 py-1">{review.flavor}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ================= FULL-WIDTH LIFESTYLE BANNER ================= */}
       <section className="relative w-full bg-gradient-to-r from-[#FF1D8E] to-[#FDE047] py-24 md:py-32 overflow-hidden">
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none opacity-10">
