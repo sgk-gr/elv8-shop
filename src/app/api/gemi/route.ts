@@ -5,10 +5,13 @@ const GEMI_AFM = "803354749";
 const GEMI_AR_GEMI = "195202901000";
 const GEMI_BASE_URL = "https://opendata-api.businessportal.gr/api/opendata/v1";
 
-// In-memory server cache to strictly honor rate limit (max 8 req/min)
-let cachedData: any = null;
-let lastFetchTime = 0;
-const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes cache
+// Always fetch live data on each visit. The last good snapshot is only a safety
+// net when GEMI rate-limits (max 8 req/min) or is temporarily unreachable.
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
+let lastGoodData: any = null;
+const NO_STORE_HEADERS = { "Cache-Control": "no-store" };
 
 // Comprehensive baseline fallback matching official GEMI record
 const FALLBACK_COMPANY_DATA = {
@@ -137,26 +140,19 @@ const FALLBACK_COMPANY_DATA = {
 };
 
 export async function GET() {
-  const now = Date.now();
-
-  // Return cached data if fresh
-  if (cachedData && now - lastFetchTime < CACHE_TTL_MS) {
-    return NextResponse.json({
-      success: true,
-      source: "cache",
-      data: cachedData,
-    });
-  }
+  let rateLimited = false;
 
   try {
-    // 1. Fetch Company Info
+    // 1. Fetch Company Info (live on every visit)
     const companyRes = await fetch(`${GEMI_BASE_URL}/companies?afm=${GEMI_AFM}`, {
       headers: {
         api_key: GEMI_API_KEY,
         Accept: "application/json",
       },
-      next: { revalidate: 3600 },
+      cache: "no-store",
     });
+
+    if (companyRes.status === 429) rateLimited = true;
 
     let companyData = FALLBACK_COMPANY_DATA;
 
@@ -167,15 +163,17 @@ export async function GET() {
       }
     }
 
-    // 2. Fetch Documents / PDFs
+    // 2. Fetch Documents / PDFs (live on every visit)
     try {
       const docsRes = await fetch(`${GEMI_BASE_URL}/companies/${companyData.arGemi || GEMI_AR_GEMI}/documents`, {
         headers: {
           api_key: GEMI_API_KEY,
           Accept: "application/json",
         },
-        next: { revalidate: 3600 },
+        cache: "no-store",
       });
+
+      if (docsRes.status === 429) rateLimited = true;
 
       if (docsRes.ok) {
         const docsJson = await docsRes.json();
@@ -206,20 +204,27 @@ export async function GET() {
       console.warn("GEMI Documents API fetch fallback:", docErr);
     }
 
-    cachedData = companyData;
-    lastFetchTime = now;
+    if (rateLimited && lastGoodData) {
+      return NextResponse.json({
+        success: true,
+        source: "rate-limited",
+        data: lastGoodData,
+      }, { headers: NO_STORE_HEADERS });
+    }
+
+    if (!rateLimited) lastGoodData = companyData;
 
     return NextResponse.json({
       success: true,
-      source: "api",
+      source: rateLimited ? "fallback" : "api",
       data: companyData,
-    });
+    }, { headers: NO_STORE_HEADERS });
   } catch (error: any) {
     console.error("GEMI API Error, utilizing fallback:", error);
     return NextResponse.json({
       success: true,
       source: "fallback",
-      data: FALLBACK_COMPANY_DATA,
-    });
+      data: lastGoodData || FALLBACK_COMPANY_DATA,
+    }, { headers: NO_STORE_HEADERS });
   }
 }

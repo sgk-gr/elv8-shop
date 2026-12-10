@@ -37,7 +37,7 @@ export default function GemiClient() {
     async function loadGemiData() {
       try {
         setLoading(true);
-        const res = await fetch("/api/gemi");
+        const res = await fetch("/api/gemi/", { cache: "no-store" });
         const json = await res.json();
         if (json.success && json.data) {
           setData(json.data);
