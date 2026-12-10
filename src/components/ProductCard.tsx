@@ -5,7 +5,6 @@ import Image from "next/image";
 import { WooProduct } from "@/types/product";
 import { Heart, ShoppingBag } from "lucide-react";
 import { useFavorites } from "@/context/FavoritesContext";
-import { useCart } from "@/context/CartContext";
 
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -21,7 +20,6 @@ export default function ProductCard({ product, backUrl }: ProductCardProps) {
   const image = product.images?.[0];
   const hasDiscount = product.on_sale && product.regular_price;
   const { isFavorite, toggleFavorite } = useFavorites();
-  const { addItem, setIsCartOpen } = useCart();
   const favorite = isFavorite(product.id);
 
   useEffect(() => {
@@ -36,13 +34,6 @@ export default function ProductCard({ product, backUrl }: ProductCardProps) {
     e.preventDefault();
     e.stopPropagation();
     toggleFavorite(product);
-  };
-
-  const handleAddToCart = (e: React.MouseEvent) => {
-    e.preventDefault();
-    e.stopPropagation();
-    addItem(product);
-    setIsCartOpen(true);
   };
 
   const isNew = true; // Highlight / badge state
@@ -111,14 +102,13 @@ export default function ProductCard({ product, backUrl }: ProductCardProps) {
                 </span>
               </div>
 
-              {/* Shopping Bag Button inside card */}
-              <button
-                onClick={handleAddToCart}
-                aria-label="Add to cart"
-                className="w-10 h-10 rounded-full flex items-center justify-center shadow-md hover:scale-110 active:scale-95 transition-all duration-300 bg-black text-white hover:bg-[#FF1D8E]"
+              {/* Shopping Bag Icon inside card (navigates to product page) */}
+              <div
+                aria-label="View product"
+                className="w-10 h-10 rounded-full flex items-center justify-center shadow-md group-hover:scale-110 transition-all duration-300 bg-black text-white group-hover:bg-[#FF1D8E]"
               >
                 <ShoppingBag className="w-4 h-4" />
-              </button>
+              </div>
             </div>
           </div>
 
