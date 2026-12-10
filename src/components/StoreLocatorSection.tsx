@@ -16,33 +16,10 @@ export interface StoreLocation {
   query: string;
 }
 
-const FALLBACK_STORES: StoreLocation[] = [
-  {
-    id: 1,
-    name: "Beast Gym",
-    address: "Ερμού 1 & Λυκοβρύσεως 14",
-    city: "Μεταμόρφωση, Αθήνα",
-    zip: "14452",
-    phone: "6999524389",
-    type: "gym",
-    query: "Ερμού 1, Μεταμόρφωση 14452, Ελλάδα",
-  },
-  {
-    id: 2,
-    name: "Kastoria Sports & Fitness",
-    address: "Μέγας Αλέξανδρος 18",
-    city: "Καστοριά",
-    zip: "52100",
-    phone: "+30 24670 81234",
-    type: "gym",
-    query: "Μεγάλου Αλεξάνδρου 18, Καστοριά 52100, Ελλάδα",
-  },
-];
-
 export default function StoreLocatorSection() {
   const [searchQuery, setSearchQuery] = useState("");
-  const [selectedStore, setSelectedStore] = useState<StoreLocation>(FALLBACK_STORES[0]);
-  const [stores, setStores] = useState<StoreLocation[]>(FALLBACK_STORES);
+  const [selectedStore, setSelectedStore] = useState<StoreLocation | null>(null);
+  const [stores, setStores] = useState<StoreLocation[]>([]);
   const [isOverviewMode, setIsOverviewMode] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
   const { t } = useTranslation();
@@ -57,10 +34,10 @@ export default function StoreLocatorSection() {
 
       for (const url of endpoints) {
         try {
-          const res = await fetch(url);
+          const res = await fetch(url, { cache: "no-store" });
           if (res.ok) {
             const data = await res.json();
-            if (Array.isArray(data) && data.length > 0) {
+            if (Array.isArray(data)) {
               const mapped: StoreLocation[] = data.map((item: any, idx: number) => {
                 const name = item.name || item.title?.rendered || `Store #${idx + 1}`;
                 const address = item.address || item.meta?.address || "";
@@ -85,18 +62,18 @@ export default function StoreLocatorSection() {
               });
 
               setStores(mapped);
-              setSelectedStore(mapped[0]);
+              setSelectedStore(mapped[0] || null);
               setIsLoading(false);
               return;
             }
           }
         } catch {
-          // Fallback if network fails
+          // Try next endpoint or fallback
         }
       }
 
-      setStores(FALLBACK_STORES);
-      setSelectedStore(FALLBACK_STORES[0]);
+      setStores([]);
+      setSelectedStore(null);
       setIsLoading(false);
     };
 
@@ -117,7 +94,10 @@ export default function StoreLocatorSection() {
   });
 
   const getMapEmbedUrl = () => {
-    if (isOverviewMode) {
+    if (isOverviewMode || !selectedStore) {
+      if (isZipSearch && filteredStores.length === 0 && searchQuery.trim()) {
+        return `https://maps.google.com/maps?q=${encodeURIComponent(searchQuery.trim() + ", Ελλάδα")}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+      }
       return `https://maps.google.com/maps?q=${encodeURIComponent("Ελλάδα")}&t=&z=6&ie=UTF8&iwloc=&output=embed`;
     }
     // If user searched a zip and no stores found, show the zip area on the map
