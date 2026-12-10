@@ -179,20 +179,22 @@ export async function GET() {
 
       if (docsRes.ok) {
         const docsJson = await docsRes.json();
-        const formattedPublications = (docsJson.publication || []).map((pub: any, idx: number) => ({
+        const fallbackPublication = FALLBACK_COMPANY_DATA.documents.publication[0];
+
+        const formattedPublications = (Array.isArray(docsJson.publication) ? docsJson.publication : []).map((pub: any, idx: number) => ({
           id: pub.id || `pub-${idx + 1}`,
-          title: pub.title || pub.descr || `Ανακοίνωση Δημοσιότητας Γ.Ε.ΜΗ. #${idx + 1}`,
-          date: pub.date || pub.dtFrom || companyData.incorporationDate,
-          type: pub.type || "Δημοσίευση Γ.Ε.ΜΗ.",
-          url: pub.url || pub.fileUrl || "https://eyms.businessportal.gr/preview/989e436b93bb68b4322f0e6f39e681e6/announcement-certificate/print",
+          title: pub.title || pub.descr || (idx === 0 ? fallbackPublication.title : `Ανακοίνωση Δημοσιότητας Γ.Ε.ΜΗ. #${idx + 1}`),
+          date: pub.date || pub.dtFrom || (idx === 0 ? fallbackPublication.date : companyData.incorporationDate),
+          type: pub.type || fallbackPublication.type,
+          url: pub.url || pub.fileUrl || fallbackPublication.url,
         }));
 
-        const formattedDecisions = (docsJson.decision || []).map((dec: any, idx: number) => ({
-          id: dec.id || `dec-${idx + 1}`,
-          title: dec.title || dec.descr || `Απόφαση / Πρακτικό Οργάνου #${idx + 1}`,
-          date: dec.date || dec.dtFrom || companyData.incorporationDate,
+        const formattedDecisions = (Array.isArray(docsJson.decision) ? docsJson.decision : []).map((dec: any, idx: number) => ({
+          id: dec.id || dec.kak || `dec-${idx + 1}`,
+          title: dec.title || dec.decisionSubject?.trim() || dec.summary?.trim() || dec.descr || `Απόφαση / Πρακτικό Οργάνου #${idx + 1}`,
+          date: dec.date || dec.dateRegistrated || dec.dateAnnounced || dec.dtFrom || companyData.incorporationDate,
           type: dec.type || "Απόφαση Οργάνου",
-          url: dec.url || dec.fileUrl || "#",
+          url: dec.url || dec.fileUrl || dec.assemblyDecisionUrl || "#",
         }));
 
         companyData.documents = {

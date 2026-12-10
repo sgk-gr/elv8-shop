@@ -126,6 +126,17 @@ export default function GemiClient() {
     return matchesFilter && matchesQuery;
   });
 
+  const capitalStock = Number(company.capital?.[0]?.capitalStock) || 3000;
+  const stockAmount = Number(company.stocks?.[0]?.amount);
+  const stockNominal = Number(company.stocks?.[0]?.nominalPrice);
+  const hasStockInfo = Number.isFinite(stockAmount) && Number.isFinite(stockNominal);
+  const capitalSummaryEl = `Συνολικό Εταιρικό Κεφάλαιο: €${capitalStock.toLocaleString("el-GR")},00${
+    hasStockInfo ? ` (${stockAmount.toLocaleString("el-GR")} ${stockAmount === 1 ? "Κεφαλαιακό Μερίδιο" : "Κεφαλαιακά Μερίδια"} των €${stockNominal.toLocaleString("el-GR")})` : ""
+  }`;
+  const capitalSummaryEn = `Total Share Capital: €${capitalStock.toLocaleString("en-US")},00${
+    hasStockInfo ? ` (${stockAmount.toLocaleString("en-US")} Capital ${stockAmount === 1 ? "Share" : "Shares"} of €${stockNominal.toLocaleString("en-US")} each)` : ""
+  }`;
+
   return (
     <main className="min-h-screen bg-slate-50/50 pb-20 pt-28 md:pt-36">
       <div className="container max-w-7xl mx-auto px-4 md:px-8">
@@ -209,7 +220,7 @@ export default function GemiClient() {
                 {isEl ? "Εταιρικό Κεφάλαιο" : "Share Capital"}
               </span>
               <span className="text-base md:text-lg font-black text-emerald-400 font-body">
-                €{(company.capital?.[0]?.capitalStock || 3000).toLocaleString('el-GR')},00
+                €{capitalStock.toLocaleString('el-GR')},00
               </span>
             </div>
           </div>
@@ -380,9 +391,7 @@ export default function GemiClient() {
                     {isEl ? "Διαχειριστές & Εταίροι Εταιρείας" : "Management Board & Shareholders"}
                   </h2>
                   <p className="text-slate-500 text-xs font-body mt-1">
-                    {isEl
-                      ? "Συνολικό Εταιρικό Κεφάλαιο: €3.000,00 (2 Κεφαλαιακά Μερίδια των €1.500,00)"
-                      : "Total Share Capital: €3,000.00 (2 Capital Shares of €1,500.00 each)"}
+                    {isEl ? capitalSummaryEl : capitalSummaryEn}
                   </p>
                 </div>
               </div>
