@@ -377,15 +377,15 @@ export default function AboutClient() {
       </section>
 
       {/* ================= 5. PHILOSOPHY ================= */}
-      <section className="py-20 sm:py-28 bg-slate-900 text-white relative">
-        <div className="container max-w-5xl mx-auto px-6 text-center space-y-8">
+      <section className="py-12 sm:py-16 bg-slate-900 text-white relative">
+        <div className="container max-w-5xl mx-auto px-6 text-center space-y-5">
           <span className="text-[#FDE047] text-xs font-black tracking-[0.25em] uppercase">
             {isEl ? "Η Φιλοσοφία Μας" : "Our Philosophy"}
           </span>
-          <h2 className="text-3xl sm:text-5xl font-black font-display tracking-tight text-white">
+          <h2 className="text-2xl sm:text-4xl font-black font-display tracking-tight text-white">
             Born in Greece. Built for Focus.
           </h2>
-          <div className="text-slate-300 text-base sm:text-xl leading-relaxed max-w-3xl mx-auto font-light space-y-3">
+          <div className="text-slate-300 text-sm sm:text-lg leading-relaxed max-w-3xl mx-auto font-light space-y-2">
             {isEl ? (
               <>
                 <p>Δημιουργήσαμε το ELV8 στην Ελλάδα με μια ξεκάθαρη αποστολή: να δημιουργήσουμε ένα Focus Drink που ανταποκρίνεται στις απαιτήσεις και τις φιλοδοξίες του σύγχρονου ανθρώπου.</p>
@@ -408,7 +408,7 @@ export default function AboutClient() {
               </>
             )}
           </div>
-          <div className="pt-4">
+          <div className="pt-2">
             <span className="text-white font-bold text-base block font-display">
               The ELV8 Team
             </span>
