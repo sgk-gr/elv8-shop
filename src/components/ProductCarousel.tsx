@@ -85,9 +85,8 @@ function ProductAqaCard({ product }: { product: WooProduct }) {
                     {product.name}
                 </h3>
 
-                {/* Size & Price Row */}
-                <div className="flex items-center justify-between w-full mb-4">
-                    <span className="text-slate-500 text-sm font-normal">250ml</span>
+                {/* Price Row */}
+                <div className="flex items-center justify-end w-full mb-4">
                     <span className="font-bold text-slate-900 text-[17px]">{formattedPrice}</span>
                 </div>
 
