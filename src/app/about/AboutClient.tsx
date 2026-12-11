@@ -141,91 +141,115 @@ export default function AboutClient() {
           
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <h2 className="text-3xl sm:text-5xl font-black text-slate-900 font-display tracking-tight">
-              {isEl ? "Σχεδιασμένο για Κάθε Δημιουργικό Άνθρωπο" : "Built For Every Kind of Achiever"}
+              Big Ideas. Bigger Ambitions.
             </h2>
-            <p className="text-slate-600 text-base sm:text-lg">
+            <div className="text-slate-600 text-base sm:text-lg space-y-2">
               {isEl ? (
-                "Από το γυμναστήριο στο γραφείο, και από το στούντιο στην τάξη, η φόρμουλα σταδιακής αποδέσμευσης του ELV8 σας κρατά συγκεντρωμένους χωρίς crash."
+                <>
+                  <p>Για τα απαιτητικά πρωινά, τις μεγάλες ιδέες, τα δημιουργικά sessions και τους στόχους που σε κάνουν να στοχεύεις ψηλότερα.</p>
+                  <p>Το ELV8 είναι ένα Focus Drink με προσεκτικά επιλεγμένα λειτουργικά συστατικά, σχεδιασμένο για ανθρώπους με ανήσυχο μυαλό, παραγωγική καθημερινότητα και μεγάλες φιλοδοξίες.</p>
+                  <p>Από το γραφείο στο στούντιο. Από τη μελέτη και το gaming μέχρι την προπόνηση.</p>
+                  <p><strong>Focus. Productivity. Ambition.</strong></p>
+                  <p><strong>Elevate Yourself.</strong></p>
+                </>
               ) : (
-                "From the gym to the studio, from the office to the classroom, ELV8's slow-release formula keeps you focused and energized without the crash."
+                <>
+                  <p>For demanding mornings, big ideas, creative sessions and the goals that make you aim higher.</p>
+                  <p>ELV8 is a Focus Drink with carefully selected functional ingredients, designed for people with a restless mind, a productive everyday life and big ambitions.</p>
+                  <p>From the office to the studio. From studying and gaming to training.</p>
+                  <p><strong>Focus. Productivity. Ambition.</strong></p>
+                  <p><strong>Elevate Yourself.</strong></p>
+                </>
               )}
-            </p>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             
             {/* Card 1: Work & Study */}
-            <div className="bg-white border border-slate-200/80 rounded-3xl shadow-sm hover:shadow-xl hover:border-[#FF1D8E] transition-all duration-300 overflow-hidden">
+            <div className="bg-white border border-slate-200/80 rounded-3xl shadow-sm hover:shadow-xl hover:border-[#FF1D8E] transition-all duration-300 overflow-hidden flex flex-col">
               <div className="relative w-full h-40">
                 <Image src="/about-office.jpg" alt="Office & Studying" fill className="object-cover" />
               </div>
-              <div className="p-6 space-y-2 text-left">
+              <div className="p-6 text-left flex flex-col flex-1">
                 <h3 className="text-xl font-bold font-display text-slate-900">
                   {isEl ? "Επαγγελματίες & Φοιτητές" : "Professionals & Students"}
                 </h3>
-                <p className="text-slate-600 text-sm leading-relaxed">
+                <p className="mt-2 text-slate-600 text-sm leading-relaxed">
                   {isEl ? (
-                    "Μείνετε απόλυτα συγκεντρωμένοι κατά τη διάρκεια της δουλειάς, σε μαραθώνιους κώδικα ή στην προετοιμασία εξετάσεων. Χωρίς απογευματινή κούραση."
+                    "Για τις ημέρες γεμάτες meetings, τα απαιτητικά deadlines, τα πολύωρα coding sessions και τις ατελείωτες ώρες μελέτης. Το ELV8 είναι το Focus Drink για τις στιγμές που η συγκέντρωση και η παραγωγικότητα έχουν σημασία."
                   ) : (
-                    "Stay razor-sharp during long work sessions, coding marathons, or exam prep. Sustained focus, zero afternoon slump."
+                    "For days full of meetings, demanding deadlines, long coding sessions and endless hours of study. ELV8 is the Focus Drink for the moments when focus and productivity matter."
                   )}
+                </p>
+                <p className="mt-auto pt-4 text-[#FF1D8E] text-xs sm:text-[13px] font-bold tracking-wide">
+                  Work Smarter. Think Bigger.
                 </p>
               </div>
             </div>
 
-            {/* Card 2: Fitness & Gym */}
-            <div className="bg-white border border-slate-200/80 rounded-3xl shadow-sm hover:shadow-xl hover:border-[#FF1D8E] transition-all duration-300 overflow-hidden">
+            {/* Card 2: Training & Performance */}
+            <div className="bg-white border border-slate-200/80 rounded-3xl shadow-sm hover:shadow-xl hover:border-[#FF1D8E] transition-all duration-300 overflow-hidden flex flex-col">
               <div className="relative w-full h-40">
                 <Image src="/about-gym.jpg" alt="Gym & Sports" fill className="object-cover" />
               </div>
-              <div className="p-6 space-y-2 text-left">
+              <div className="p-6 text-left flex flex-col flex-1">
                 <h3 className="text-xl font-bold font-display text-slate-900">
-                  {isEl ? "Αθλητές & Γυμναστήριο" : "Athletes & Gym"}
+                  Training &amp; Performance
                 </h3>
-                <p className="text-slate-600 text-sm leading-relaxed">
+                <p className="mt-2 text-slate-600 text-sm leading-relaxed">
                   {isEl ? (
-                    "Τροφοδοτήστε την προπόνησή σας με φυσική καφεΐνη, ταυρίνη και ηλεκτρολύτες. Διατηρήστε τη μέγιστη ένταση από το ζέσταμα έως την τελευταία επανάληψη."
+                    "Από το πρώτο ζέσταμα μέχρι την τελευταία επανάληψη. Το ELV8 συνδυάζει φυσική καφεΐνη, L-θεανίνη και προσεκτικά επιλεγμένα λειτουργικά συστατικά, για τις στιγμές που η συγκέντρωση, η πειθαρχία και η αφοσίωση στους στόχους σου έχουν σημασία."
                   ) : (
-                    "Fuel your training with natural caffeine, Taurine, and electrolytes. Maintain peak intensity from warm-up to the final rep."
+                    "From the first warm-up to the final rep. ELV8 combines natural caffeine, L-theanine and carefully selected functional ingredients, for the moments when focus, discipline and dedication to your goals matter."
                   )}
+                </p>
+                <p className="mt-auto pt-4 text-[#FF1D8E] text-xs sm:text-[13px] font-bold tracking-wide">
+                  Train Hard. Stay Focused.
                 </p>
               </div>
             </div>
 
             {/* Card 3: Outdoors & Gaming */}
-            <div className="bg-white border border-slate-200/80 rounded-3xl shadow-sm hover:shadow-xl hover:border-[#FF1D8E] transition-all duration-300 overflow-hidden">
+            <div className="bg-white border border-slate-200/80 rounded-3xl shadow-sm hover:shadow-xl hover:border-[#FF1D8E] transition-all duration-300 overflow-hidden flex flex-col">
               <div className="relative w-full h-40">
                 <Image src="/about-outdoors.jpg" alt="Outdoors & Trips" fill className="object-cover" />
               </div>
-              <div className="p-6 space-y-2 text-left">
+              <div className="p-6 text-left flex flex-col flex-1">
                 <h3 className="text-xl font-bold font-display text-slate-900">
                   {isEl ? "Gamers & Δημιουργοί" : "Gamers & Creators"}
                 </h3>
-                <p className="text-slate-600 text-sm leading-relaxed">
+                <p className="mt-2 text-slate-600 text-sm leading-relaxed">
                   {isEl ? (
-                    "Τα πολύωρα sessions απαιτούν γρήγορα αντανακλαστικά και βαθιά εστίαση. Τα νοοτροπικά του ELV8 σας κρατούν συγκεντρωμένους χωρίς τρέμουλο."
+                    "Από τα competitive gaming sessions μέχρι την επόμενη μεγάλη δημιουργική ιδέα. Το ELV8 είναι το Focus Drink για τις στιγμές που κάθε απόφαση, κάθε λεπτομέρεια και κάθε ιδέα μετράει."
                   ) : (
-                    "Long sessions demand sharp reactions and deep focus. ELV8's nootropics and slow-release formula keep you locked in, without the jitters."
+                    "From competitive gaming sessions to the next big creative idea. ELV8 is the Focus Drink for the moments when every decision, every detail and every idea counts."
                   )}
+                </p>
+                <p className="mt-auto pt-4 text-[#FF1D8E] text-xs sm:text-[13px] font-bold tracking-wide">
+                  Stay Focused. Keep Creating.
                 </p>
               </div>
             </div>
 
-            {/* Card 4: Daily Life */}
-            <div className="bg-white border border-slate-200/80 rounded-3xl shadow-sm hover:shadow-xl hover:border-[#FF1D8E] transition-all duration-300 overflow-hidden">
+            {/* Card 4: Everyday Ambition */}
+            <div className="bg-white border border-slate-200/80 rounded-3xl shadow-sm hover:shadow-xl hover:border-[#FF1D8E] transition-all duration-300 overflow-hidden flex flex-col">
               <div className="relative w-full h-40">
                 <Image src="/about-daily.jpg" alt="Everyday Hustle" fill className="object-cover" />
               </div>
-              <div className="p-6 space-y-2 text-left">
+              <div className="p-6 text-left flex flex-col flex-1">
                 <h3 className="text-xl font-bold font-display text-slate-900">
-                  {isEl ? "Ο Καθημερινός Hustler" : "The Everyday Hustler"}
+                  Everyday Ambition
                 </h3>
-                <p className="text-slate-600 text-sm leading-relaxed">
+                <p className="mt-2 text-slate-600 text-sm leading-relaxed">
                   {isEl ? (
-                    "Για ανθρώπους με μεγάλες φιλοδοξίες και απαιτητική καθημερινότητα. Σταθερή ενέργεια για να είστε παραγωγικοί από το πρωί έως το βράδυ."
+                    "Για όσους έχουν μεγάλες ιδέες, υψηλούς στόχους και τη φιλοδοξία να εξελίσσονται καθημερινά. Το ELV8 είναι το Focus Drink για τις απαιτητικές ημέρες και τις στιγμές που θέλεις να δώσεις τον καλύτερό σου εαυτό."
                   ) : (
-                    "For people with big ambitions and busy lives. Slow-release energy means you stay productive and driven from morning to night."
+                    "For those with big ideas, high goals and the ambition to evolve every day. ELV8 is the Focus Drink for demanding days and the moments you want to give your best."
                   )}
+                </p>
+                <p className="mt-auto pt-4 text-[#FF1D8E] text-xs sm:text-[13px] font-bold tracking-wide">
+                  Dream Bigger. Aim Higher.
                 </p>
               </div>
             </div>
