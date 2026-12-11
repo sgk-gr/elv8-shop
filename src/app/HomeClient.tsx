@@ -357,7 +357,7 @@ export default function HomeClient({
 
       <div className="w-full snap-align-none bg-white text-slate-900 py-6 border-t border-slate-100">
         <ProductCarousel
-          title={isEl ? "Το ELV8 Ανταποκρίνεται στις Προσδοκίες σας" : "ELV8 Suited to Your Expectations"}
+          title="ELV8 Yourself"
           products={[...initialFeaturedProducts].reverse()}
           isLoading={false}
           backUrl="/"
