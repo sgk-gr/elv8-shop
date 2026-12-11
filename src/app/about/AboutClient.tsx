@@ -260,10 +260,10 @@ export default function AboutClient() {
       </section>
 
       {/* ================= 4. FORMULA & INGREDIENTS ================= */}
-      <section className="py-20 sm:py-28 bg-white relative">
+      <section className="py-10 sm:py-16 bg-white relative">
         <div className="container max-w-7xl mx-auto px-6 md:px-12">
           
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
             
             {/* Left Image Showcase */}
             <div className="w-full lg:w-5/12 flex justify-center">
@@ -278,7 +278,7 @@ export default function AboutClient() {
             </div>
 
             {/* Right Content */}
-            <div className="w-full lg:w-7/12 space-y-6 text-left">
+            <div className="w-full lg:w-7/12 space-y-5 text-left">
               <h2 className="text-3xl sm:text-5xl font-black font-display tracking-tight text-slate-900">
                 {isEl ? "Κάθε συστατικό έχει τον λόγο του." : "Every Ingredient Has Its Purpose."}
               </h2>
@@ -290,7 +290,7 @@ export default function AboutClient() {
                 )}
               </p>
 
-              <div className="space-y-4 pt-2">
+              <div className="space-y-3 pt-2">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-6 h-6 text-[#FF1D8E] shrink-0 mt-0.5" />
                   <div>
