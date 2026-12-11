@@ -27,20 +27,30 @@ export default function AboutClient() {
             {/* Left Copy */}
             <div className="w-full lg:w-6/12 text-left space-y-6">
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-black tracking-tight leading-[1.05] text-slate-900">
-                {isEl ? (
-                  <>Ενέργεια Σχεδιασμένη για <span className="text-[#FF1D8E]">Όλους.</span></>
-                ) : (
-                  <>Energy Built For <span className="text-[#FF1D8E]">Everyone.</span></>
-                )}
+                Made for <span className="text-[#FF1D8E]">Ambitious Minds.</span>
               </h1>
 
-              <p className="text-slate-600 text-base sm:text-lg leading-relaxed font-normal">
+              <div className="text-slate-600 text-base sm:text-lg leading-relaxed font-normal space-y-3">
                 {isEl ? (
-                  <>Το ELV8 δημιουργήθηκε για φιλόδοξους ανθρώπους που αρνούνται να επιβραδύνουν. Είτε είστε αθλητής που ξεπερνά τα όριά του, επαγγελματίας που κυνηγά προθεσμίες, φοιτητής που διαβάζει για εξετάσεις, είτε gamer σε πολύωρο session, το ELV8 προσφέρει καθαρή, διαρκή ενέργεια με <strong>μηδενικό crash</strong>. Χωρίς απότομες αυξομειώσεις. Χωρίς νευρικότητα. Μόνο σταθερή, υψηλή απόδοση.</>
+                  <>
+                    <p>Οι μεγάλες ιδέες χρειάζονται συγκέντρωση. Οι μεγάλοι στόχοι χρειάζονται αφοσίωση.</p>
+                    <p>Δημιουργήσαμε το ELV8 για ανθρώπους που σκέφτονται διαφορετικά, δημιουργούν, εξελίσσονται και δεν σταματούν να θέτουν νέους στόχους.</p>
+                    <p>Ένα Focus Drink σχεδιασμένο για τη σύγχρονη καθημερινότητα, με φυσική καφεΐνη, L-θεανίνη, χολίνη, Panax Ginseng και βιταμίνες Β6 &amp; Β12, σε μια αναζωογονητική βάση πράσινου τσαγιού.</p>
+                    <p>Από το πρώτο meeting μέχρι το τελευταίο deadline. Από τη μελέτη και το gaming μέχρι την προπόνηση. Για κάθε στιγμή που θέλεις να επικεντρωθείς σε αυτό που έχει σημασία.</p>
+                    <p><strong>Zero Sugar. Zero Calories. Big Ambitions.</strong></p>
+                    <p><strong>Elevate Yourself.</strong></p>
+                  </>
                 ) : (
-                  <>ELV8 was created for ambitious people who refuse to slow down. Whether you are an athlete pushing limits, a professional chasing deadlines, a student grinding through exams, or a gamer locked in for hours, ELV8 delivers clean, sustained energy with <strong>zero crash</strong>. No spikes. No jitters. Just steady, elevated performance.</>
+                  <>
+                    <p>Big ideas need focus. Big goals need dedication.</p>
+                    <p>We created ELV8 for people who think differently, create, evolve, and never stop setting new goals.</p>
+                    <p>A Focus Drink designed for modern everyday life, with natural caffeine, L-theanine, choline, Panax Ginseng and vitamins B6 &amp; B12, in a refreshing green tea base.</p>
+                    <p>From the first meeting to the last deadline. From studying and gaming to training. For every moment you want to focus on what matters.</p>
+                    <p><strong>Zero Sugar. Zero Calories. Big Ambitions.</strong></p>
+                    <p><strong>Elevate Yourself.</strong></p>
+                  </>
                 )}
-              </p>
+              </div>
 
               <div className="pt-2 flex flex-wrap items-center gap-4">
                 <a
@@ -107,19 +117,19 @@ export default function AboutClient() {
           <div className="space-y-1">
             <p className="text-3xl sm:text-4xl font-black font-display">0g</p>
             <p className="text-xs sm:text-sm font-bold uppercase tracking-wider">
-              {isEl ? "Χωρίς Ζάχαρη" : "Added Sugar"}
+              Zero Sugar
             </p>
           </div>
           <div className="space-y-1">
-            <p className="text-3xl sm:text-4xl font-black font-display">4x</p>
+            <p className="text-3xl sm:text-4xl font-black font-display">{isEl ? "ΒΙΤΑΜΙΝΕΣ B6-B12" : "VITAMINS B6-B12"}</p>
             <p className="text-xs sm:text-sm font-bold uppercase tracking-wider">
-              {isEl ? "Απαραίτητες Βιταμίνες Β" : "Essential B Vitamins"}
+              {isEl ? "Απαραίτητες Βιταμίνες" : "Essential Vitamins"}
             </p>
           </div>
           <div className="space-y-1">
             <p className="text-3xl sm:text-4xl font-black font-display">⚡</p>
             <p className="text-xs sm:text-sm font-bold uppercase tracking-wider">
-              {isEl ? "Σταδιακή Αποδέσμευση" : "Slow Release Energy"}
+              {isEl ? "Έξυπνη Σύνθεση" : "Smart Blend"}
             </p>
           </div>
         </div>
