@@ -269,8 +269,8 @@ export default function AboutClient() {
             <div className="w-full lg:w-5/12 flex justify-center">
               <div className="relative w-full max-w-[480px] aspect-[4/3] rounded-[32px] overflow-hidden shadow-2xl border border-slate-100">
                 <Image
-                  src="/opengraph-image.png"
-                  alt="ELV8 Energy Drink Showcase"
+                  src="/ice.jpeg"
+                  alt="ELV8 Strawberry Lemon can on ice"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-700"
                 />
@@ -280,13 +280,13 @@ export default function AboutClient() {
             {/* Right Content */}
             <div className="w-full lg:w-7/12 space-y-6 text-left">
               <h2 className="text-3xl sm:text-5xl font-black font-display tracking-tight text-slate-900">
-                {isEl ? "Τι Κρύβεται Μέσα σε Κάθε Κουτάκι" : "What Goes Into Every Can"}
+                {isEl ? "Κάθε συστατικό έχει τον λόγο του." : "Every Ingredient Has Its Purpose."}
               </h2>
               <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
                 {isEl ? (
-                  "Πιστεύουμε στην απόλυτη διαφάνεια και στα υψηλής ποιότητας συστατικά. Η φόρμουλά μας προσφέρει καθαρή ενέργεια σταδιακής αποδέσμευσης χωρίς συμβιβασμούς."
+                  "Έξυπνη σύνθεση. Προσεκτικά επιλεγμένα λειτουργικά συστατικά. Απόλυτη διαφάνεια. Ανακάλυψε τη φόρμουλα πίσω από το ELV8 Focus Drink."
                 ) : (
-                  "We believe in radical transparency and high-quality ingredients. Our formula delivers clean, slow-release energy with no jitters, no crash, no compromises. Just the best version of you, sustained."
+                  "Smart formula. Carefully selected functional ingredients. Absolute transparency. Discover the formula behind ELV8 Focus Drink."
                 )}
               </p>
 
@@ -295,10 +295,10 @@ export default function AboutClient() {
                   <CheckCircle2 className="w-6 h-6 text-[#FF1D8E] shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-slate-900 text-base">
-                      {isEl ? "Φυσικός Καφές & Εκχύλισμα Γκουαρανά" : "Natural Coffee & Guarana Extract"}
+                      {isEl ? "100 mg Φυσική Καφεΐνη" : "100 mg Natural Caffeine"}
                     </h4>
                     <p className="text-slate-600 text-sm">
-                      {isEl ? "Προσφέρει παρατεταμένη εγρήγορση χωρίς τη νευρικότητα του απλού καφέ." : "Provides sustained alertness without nervous jitters."}
+                      {isEl ? "Για τα απαιτητικά πρωινά, τις μεγάλες ιδέες και τις στιγμές που χρειάζεσαι ενέργεια." : "For demanding mornings, big ideas and the moments you need energy."}
                     </p>
                   </div>
                 </div>
@@ -307,10 +307,10 @@ export default function AboutClient() {
                   <CheckCircle2 className="w-6 h-6 text-[#FF1D8E] shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-slate-900 text-base">
-                      {isEl ? "Απαραίτητες Βιταμίνες Β (B2, B6, B12)" : "Essential B-Vitamins (B2, B6, B12)"}
+                      {isEl ? "180 mg L-Θεανίνη" : "180 mg L-Theanine"}
                     </h4>
                     <p className="text-slate-600 text-sm">
-                      {isEl ? "Βοηθούν το σώμα να μετατρέψει τα συστατικά σε φυσική ενέργεια και μειώνουν την κούραση." : "Helps body convert fat into natural energy & reduces tiredness."}
+                      {isEl ? "Ένα φυσικό αμινοξύ του πράσινου τσαγιού, που συνδυάζουμε με τη φυσική καφεΐνη. Για τις στιγμές που η συγκέντρωση έχει σημασία." : "A natural amino acid from green tea, which we combine with natural caffeine. For the moments when focus matters."}
                     </p>
                   </div>
                 </div>
@@ -319,17 +319,54 @@ export default function AboutClient() {
                   <CheckCircle2 className="w-6 h-6 text-[#FF1D8E] shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-slate-900 text-base">
-                      {isEl ? "Πνευματική Διαύγεια & Αντοχή" : "Nootropics / Focus & Endurance"}
+                      {isEl ? "250 mg Διτρυγική Χολίνη" : "250 mg Choline Bitartrate"}
                     </h4>
                     <p className="text-slate-600 text-sm">
-                      {isEl ? (
-                        "Η Ταυρίνη υποστηρίζει τη μυϊκή αντοχή και την πνευματική διαύγεια, ενώ η Νιασίνη διατηρεί σταθερά τα επίπεδα ενέργειας και τη συγκέντρωσή σας."
-                      ) : (
-                        "Taurine supports muscular endurance and mental sharpness, while Niacin keeps your energy stable and your concentration locked in."
-                      )}
+                      {isEl ? "Πηγή χολίνης, ενός απαραίτητου θρεπτικού συστατικού που συμμετέχει στη σύνθεση της ακετυλοχολίνης, ενός σημαντικού νευροδιαβιβαστή." : "A source of choline, an essential nutrient involved in the synthesis of acetylcholine, an important neurotransmitter."}
                     </p>
                   </div>
                 </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-6 h-6 text-[#FF1D8E] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="font-bold text-slate-900 text-base">
+                      {isEl ? "100 mg Panax Ginseng" : "100 mg Panax Ginseng"}
+                    </h4>
+                    <p className="text-slate-600 text-sm">
+                      {isEl ? "Ένα ξεχωριστό φυτικό συστατικό με ιστορία αιώνων και επιστημονικό ενδιαφέρον για τη γνωστική λειτουργία και την ανθρώπινη απόδοση." : "A distinct botanical ingredient with a centuries-old history and scientific interest in cognitive function and human performance."}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-6 h-6 text-[#FF1D8E] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="font-bold text-slate-900 text-base">
+                      {isEl ? "Βιταμίνες B6 & B12" : "Vitamins B6 & B12"}
+                    </h4>
+                    <p className="text-slate-600 text-sm">
+                      {isEl ? "Συμβάλλουν στον φυσιολογικό μεταβολισμό της ενέργειας, στη φυσιολογική ψυχολογική λειτουργία και στη μείωση της κόπωσης." : "Contribute to normal energy metabolism, normal psychological function and the reduction of tiredness and fatigue."}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-6 h-6 text-[#FF1D8E] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="font-bold text-slate-900 text-base">
+                      {isEl ? "95% Έγχυμα Πράσινου Τσαγιού" : "95% Green Tea Infusion"}
+                    </h4>
+                    <p className="text-slate-600 text-sm">
+                      {isEl ? "Επιλέξαμε το πραγματικό έγχυμα πράσινου τσαγιού ως βάση της φόρμουλάς μας, ένα συστατικό που είναι φυσικά πλούσιο σε βιοδραστικές ενώσεις, όπως οι πολυφαινόλες και οι κατεχίνες." : "We chose real green tea infusion as the base of our formula, an ingredient naturally rich in bioactive compounds such as polyphenols and catechins."}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="pt-2 space-y-1">
+                <p className="text-[#FF1D8E] text-sm font-bold tracking-wide">Smart Ingredients. Big Ambitions.</p>
+                <p className="text-[#FF1D8E] text-sm font-bold tracking-wide">Elevate Yourself.</p>
               </div>
 
             </div>
