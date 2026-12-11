@@ -53,12 +53,20 @@ function ScrollRestorationInner() {
         if (isPopState.current) {
             isPopState.current = false;
             const savedY = scrollPositions.current.get(pathname);
-            if (typeof savedY === "number") {
-                window.scrollTo({ top: savedY, left: 0, behavior: "instant" });
-                const raf = requestAnimationFrame(() => {
+            if (typeof savedY === "number" && savedY > 0) {
+                const restore = () => {
                     window.scrollTo({ top: savedY, left: 0, behavior: "instant" });
-                });
-                return () => cancelAnimationFrame(raf);
+                    document.documentElement.scrollTop = savedY;
+                };
+                restore();
+                const raf = requestAnimationFrame(restore);
+                const t1 = setTimeout(restore, 50);
+                const t2 = setTimeout(restore, 150);
+                return () => {
+                    cancelAnimationFrame(raf);
+                    clearTimeout(t1);
+                    clearTimeout(t2);
+                };
             }
             return;
         }
