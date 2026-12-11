@@ -383,18 +383,34 @@ export default function AboutClient() {
             {isEl ? "Η Φιλοσοφία Μας" : "Our Philosophy"}
           </span>
           <h2 className="text-3xl sm:text-5xl font-black font-display tracking-tight text-white">
-            {isEl ? "Δημιουργήθηκε στην Ελλάδα για τον Σύγχρονο Τρόπο Ζωής" : "Created in Greece for the Modern Lifestyle"}
+            Born in Greece. Built for Focus.
           </h2>
-          <p className="text-slate-300 text-base sm:text-xl leading-relaxed max-w-3xl mx-auto font-light">
+          <div className="text-slate-300 text-base sm:text-xl leading-relaxed max-w-3xl mx-auto font-light space-y-3">
             {isEl ? (
-              '"Το ELV8 ιδρύθηκε με μια ξεκάθαρη αποστολή: να δημιουργήσει ένα ρόφημα για τον σύγχρονο άνθρωπο που στοχεύει ψηλά. Είτε χτίζετε μια επιχείρηση, είτε διαβάζετε για εξετάσεις, είτε προπονείστε σκληρά, αξίζετε καθαρή ενέργεια σχεδιασμένη γύρω από τις φιλοδοξίες σας. Χωρίς crash. Χωρίς συμβιβασμούς. Μόνο ELV8."'
+              <>
+                <p>Δημιουργήσαμε το ELV8 στην Ελλάδα με μια ξεκάθαρη αποστολή: να δημιουργήσουμε ένα Focus Drink που ανταποκρίνεται στις απαιτήσεις και τις φιλοδοξίες του σύγχρονου ανθρώπου.</p>
+                <p>Συνδυάζοντας τη διατροφική επιστήμη, προσεκτικά επιλεγμένα λειτουργικά συστατικά και απολαυστική γεύση, δημιουργήσαμε κάτι διαφορετικό.</p>
+                <p>Για τους επιχειρηματίες που χτίζουν το μέλλον τους, τους επαγγελματίες που θέλουν να πετύχουν περισσότερα, τους φοιτητές που αφιερώνουν ώρες στη μελέτη, τους αθλητές που επιδιώκουν τη μέγιστη απόδοση, τους gamers που κυνηγούν το επόμενο level και τους δημιουργούς που μετατρέπουν τις ιδέες τους σε πραγματικότητα.</p>
+                <p>Για όλους εκείνους που θέτουν υψηλούς στόχους και δεν σταματούν να εξελίσσονται.</p>
+                <p>Πιστεύουμε στη δύναμη της συγκέντρωσης, της παραγωγικότητας και της φιλοδοξίας. Στη δυνατότητα να γινόμαστε λίγο καλύτεροι κάθε μέρα.</p>
+                <p><strong>Focus. Productivity. Performance. Ambition.</strong></p>
+                <p><strong>Elevate Yourself.</strong></p>
+              </>
             ) : (
-              '"ELV8 was founded with a clear mission: create a drink for the modern high-achiever. Whether you\'re building a business, studying for exams, training hard, or grinding through a late-night session, you deserve energy that\'s clean, sustained, and built around your ambitions. No crash. No compromise. Just ELV8."'
+              <>
+                <p>We created ELV8 in Greece with a clear mission: to create a Focus Drink that meets the demands and ambitions of the modern person.</p>
+                <p>Combining nutritional science, carefully selected functional ingredients and great taste, we created something different.</p>
+                <p>For entrepreneurs building their future, professionals who want to achieve more, students who dedicate hours to studying, athletes striving for maximum performance, gamers chasing the next level and creators turning their ideas into reality.</p>
+                <p>For all those who set high goals and never stop evolving.</p>
+                <p>We believe in the power of focus, productivity and ambition. In the ability to become a little better every day.</p>
+                <p><strong>Focus. Productivity. Performance. Ambition.</strong></p>
+                <p><strong>Elevate Yourself.</strong></p>
+              </>
             )}
-          </p>
+          </div>
           <div className="pt-4">
             <span className="text-white font-bold text-base block font-display">
-              {isEl ? "Η Ομάδα του ELV8" : "The ELV8 Team"}
+              The ELV8 Team
             </span>
             <span className="text-slate-400 text-xs uppercase tracking-widest font-semibold">
               {isEl ? "Αθήνα, Ελλάδα" : "Athens, Greece"}
