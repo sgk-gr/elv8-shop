@@ -258,8 +258,8 @@ export default function HomeClient({
             <div className="w-full lg:w-5/12 flex justify-center lg:justify-start items-center lg:-ml-12 xl:-ml-32 z-20">
               <div className="relative w-[300px] sm:w-[380px] md:w-[440px] lg:w-[480px] xl:w-[540px] h-[55vh] sm:h-[68vh] md:h-[72vh] lg:h-[78vh] drop-shadow-[0_25px_35px_rgba(0,0,0,0.2)]">
                 <Image
-                  src="/elv8-can-clean.png"
-                  alt="ELV8 Energy Can"
+                  src="/ELV8%20Strawberry%20Lemon%20%CF%83%CE%B5%20%CE%B4%CE%B9%CE%B1%CF%86%CE%B1%CE%BD%CE%AD%CF%82%20%CF%86%CF%8C%CE%BD%CF%84%CE%BF.png"
+                  alt="ELV8 Strawberry Lemon Energy Can"
                   fill
                   priority
                   className="object-contain"
@@ -300,7 +300,7 @@ export default function HomeClient({
                 </div>
                 <p className="text-black text-base sm:text-lg md:text-[18px] lg:text-[19px] font-normal leading-relaxed m-0 text-left">
                   <span className="font-bold">
-                    {isEl ? "Ηλεκτρολύτες & Βιταμίνες" : "Electrolytes & Vitamins"}
+                    {isEl ? "Βιταμίνη B6 & B12" : "Vitamin B6 & B12"}
                   </span>{" "}
                   {isEl 
                     ? "όπως η B2 βοηθούν το σώμα σας να παράγει φυσική ενέργεια μετατρέποντας το λίπος. Η B6 βελτιώνει τη λειτουργία του εγκεφάλου και η B12 καταπολεμά την κόπωση."
@@ -322,7 +322,7 @@ export default function HomeClient({
                 </div>
                 <p className="text-black text-base sm:text-lg md:text-[18px] lg:text-[19px] font-normal leading-relaxed m-0 text-left">
                   <span className="font-bold">
-                    {isEl ? "Πνευματική Διαύγεια" : "Nootropics & Focus"}
+                    {isEl ? "L-Θεανίνη" : "L-Theanine"}
                   </span>{" "}
                   {isEl 
                     ? "οξύνει τη γνωστική απόδοση, κρατώντας σας συγκεντρωμένους, σε εγρήγορση και παραγωγικούς κατά τις πιο απαιτητικές ώρες της ημέρας σας."
