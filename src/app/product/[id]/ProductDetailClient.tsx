@@ -597,12 +597,18 @@ export default function ProductDetailClient({ id }: { id: string }) {
                                     <div className="bg-slate-50 p-6 rounded-3xl border border-slate-100">
                                         <p className="font-bold text-sm mb-4 pb-4 border-b border-slate-200">{t("product.nutrition.serving")}</p>
                                         <div className="space-y-3">
-                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.calories")}</span><span className="font-bold">10 kcal</span></div>
-                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.sugar")}</span><span className="font-bold">0g</span></div>
-                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.caffeine")}</span><span className="font-bold">200mg</span></div>
-                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.sodium")}</span><span className="font-bold">150mg</span></div>
-                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.bvitamins")}</span><span className="font-bold">100% DV</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.calories")}</span><span className="font-bold">0 kcal</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.sugar")}</span><span className="font-bold">0 g</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.caffeine")}</span><span className="font-bold">100 mg</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.theanine")}</span><span className="font-bold">180 mg</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.choline")}</span><span className="font-bold">250 mg</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.ginseng")}</span><span className="font-bold">100 mg</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.greentea")}</span><span className="font-bold">95%</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.b6")}</span><span className="font-bold">1 mg</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.b12")}</span><span className="font-bold">{isEl ? "1,5 μg" : "1.5 μg"}</span></div>
+                                            <div className="flex justify-between text-sm"><span className="text-slate-500">{t("product.nutrition.salt")}</span><span className="font-bold">{isEl ? "0,20 g" : "0.20 g"}</span></div>
                                         </div>
+                                        <p className="mt-4 pt-4 border-t border-slate-200 text-center text-sm font-bold">Zero Sugar. Zero Calories. Big Ambitions.</p>
                                     </div>
                                 </div>
                             </TabsContent>
