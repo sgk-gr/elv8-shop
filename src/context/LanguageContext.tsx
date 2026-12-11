@@ -29,8 +29,8 @@ const translations: Record<Language, Record<string, string>> = {
         // Hero Section & Features
         "hero.caffeine": "Φυσική Καφεΐνη",
         "hero.sugar": "Χωρίς Ζάχαρη",
-        "hero.focus": "Πνευματική Διαύγεια",
-        "hero.electrolytes": "Ηλεκτρολύτες",
+        "hero.focus": "L-Θεανίνη",
+        "hero.electrolytes": "Βιταμίνη B6 & B12",
         "hero.order_now": "Παράγγειλε Τώρα",
 
         // Homepage
@@ -181,8 +181,8 @@ const translations: Record<Language, Record<string, string>> = {
         // Hero Section & Features
         "hero.caffeine": "Natural Caffeine",
         "hero.sugar": "Zero Sugar",
-        "hero.focus": "Nootropics & Focus",
-        "hero.electrolytes": "Electrolytes",
+        "hero.focus": "L-Theanine",
+        "hero.electrolytes": "Vitamin B6 & B12",
         "hero.order_now": "Order Now",
 
         // Homepage

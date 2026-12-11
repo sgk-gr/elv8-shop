@@ -180,8 +180,8 @@ export default function Footer() {
                             </li>
                             <li className="flex items-center gap-3 justify-center md:justify-start">
                                 <Phone className="w-5 h-5 flex-shrink-0 text-[#FF1D8E]" />
-                                <a href="tel:+306980273388" className="text-sm text-white/60 transition-colors hover:text-[#FF1D8E]">
-                                    +30 6980 273 388
+                                <a href="tel:+306932592647" className="text-sm text-white/60 transition-colors hover:text-[#FF1D8E]">
+                                    6932592647
                                 </a>
                             </li>
                             <li className="flex items-center gap-3 justify-center md:justify-start">
@@ -223,7 +223,7 @@ export default function Footer() {
                                 {isEl ? "Έδρα & Επικοινωνία" : "Headquarters"}
                             </span>
                             <p>ΑΛΕΞΑΝΔΡΟΥΠΟΛΕΩΣ 20, 11527 Αθήνα</p>
-                            <p className="text-white/50">Τηλ: +30 6980273388</p>
+                            <p className="text-white/50">Τηλ: 6932592647</p>
                         </div>
                     </div>
                 </div>
