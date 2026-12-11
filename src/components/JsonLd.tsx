@@ -98,7 +98,7 @@ function buildProduct(p: ProductSchema) {
         "@type": "Product",
         name: p.name,
         description: p.description || "",
-        image: p.image || `${SITE_URL}/opengraph-image.png`,
+        image: p.image || `${SITE_URL}/og-elv8.jpg`,
         sku: p.sku || "",
         url: p.url || SITE_URL,
         brand: {

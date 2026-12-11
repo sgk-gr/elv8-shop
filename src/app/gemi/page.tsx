@@ -15,10 +15,10 @@ export const metadata: Metadata = {
     url: "https://elv8now.com/gemi",
     images: [
       {
-        url: "/opengraph-image.png",
+        url: "/og-elv8.jpg",
         width: 1200,
-        height: 675,
-        alt: "ELV8 Energy GEMI Disclosures",
+        height: 630,
+        alt: "ELV8 Focus Drink",
       },
     ],
   },
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: "Στοιχεία Γ.Ε.ΜΗ. | ELV8 Energy",
     description:
       "Επίσημα δημοσιευμένα στοιχεία Γ.Ε.ΜΗ. της εταιρείας ELV8 Ι.Κ.Ε. (Αρ. Γ.Ε.ΜΗ. 195202901000, ΑΦΜ 803354749).",
-    images: ["/opengraph-image.png"],
+    images: ["/og-elv8.jpg"],
   },
 };
 

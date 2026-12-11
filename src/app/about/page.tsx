@@ -4,21 +4,21 @@ import AboutClient from "./AboutClient";
 export const metadata: Metadata = {
   title: "Σχετικά με το ELV8 | Η Φιλοσοφία & τα Συστατικά Μας",
   description:
-    "Μάθετε περισσότερα για το ELV8 Energy Drink. Ένα premium ενεργειακό ποτό χωρίς ζάχαρη, με φυσική καφεΐνη, ηλεκτρολύτες & πνευματική διαύγεια, που δημιουργήθηκε στην Ελλάδα.",
+    "Το ELV8 είναι ένα Focus Drink με 100mg φυσική καφεΐνη, 180mg L-θεανίνη, χολίνη, Panax Ginseng και βιταμίνες B6 & B12. Δημιουργήθηκε στην Ελλάδα. Zero Sugar. Big Ambitions.",
   alternates: {
     canonical: "https://elv8now.com/about",
   },
   openGraph: {
     title: "Σχετικά με το ELV8 | Η Φιλοσοφία & τα Συστατικά Μας",
     description:
-      "Μάθετε περισσότερα για το ELV8 Energy Drink. Ένα premium ενεργειακό ποτό χωρίς ζάχαρη, με φυσική καφεΐνη, ηλεκτρολύτες & πνευματική διαύγεια, που δημιουργήθηκε στην Ελλάδα.",
+      "Το ELV8 είναι ένα Focus Drink με 100mg φυσική καφεΐνη, 180mg L-θεανίνη, χολίνη, Panax Ginseng και βιταμίνες B6 & B12. Δημιουργήθηκε στην Ελλάδα.",
     url: "https://elv8now.com/about",
     images: [
       {
-        url: "/opengraph-image.png",
+        url: "/og-elv8.jpg",
         width: 1200,
-        height: 675,
-        alt: "ELV8 Energy About Us",
+        height: 630,
+        alt: "ELV8 Focus Drink",
       },
     ],
   },
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Σχετικά με το ELV8 | Η Φιλοσοφία & τα Συστατικά Μας",
     description:
-      "Μάθετε περισσότερα για το ELV8 Energy Drink. Ένα premium ενεργειακό ποτό χωρίς ζάχαρη, με φυσική καφεΐνη, ηλεκτρολύτες & πνευματική διαύγεια, που δημιουργήθηκε στην Ελλάδα.",
-    images: ["/opengraph-image.png"],
+      "Το ELV8 είναι ένα Focus Drink με 100mg φυσική καφεΐνη, 180mg L-θεανίνη, χολίνη και Panax Ginseng. Zero Sugar. Big Ambitions.",
+    images: ["/og-elv8.jpg"],
   },
 };
 

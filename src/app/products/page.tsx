@@ -7,7 +7,7 @@ export const revalidate = 14400; // Refresh every 4 hours (avoiding Vercel rate 
 
 export const metadata: Metadata = {
   title: "Ενεργειακά Ποτά ELV8 | Αγορά Όλων των Γεύσεων & Πακέτων",
-  description: "Ανακαλύψτε όλες τις γεύσεις των ενεργειακών ποτών ELV8. Zero Sugar, 200mg φυσική καφεΐνη, ηλεκτρολύτες & βιταμίνες. Δείτε τα διαθέσιμα πακέτα & προσφορές!",
+  description: "Ανακαλύψτε όλες τις γεύσεις των Focus Drinks ELV8. Zero Sugar, 100mg φυσική καφεΐνη, L-θεανίνη, χολίνη & βιταμίνες. Δείτε τα διαθέσιμα πακέτα & προσφορές!",
   alternates: {
     canonical: "https://elv8now.com/products",
   }

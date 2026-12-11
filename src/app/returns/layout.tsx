@@ -8,6 +8,7 @@ export const metadata: Metadata = {
         title: "Return Policy | ELV8 Energy",
         description: "Replacements within 14 days for damaged or defective products.",
         url: "https://elv8now.com/returns",
+        images: ["/og-elv8.jpg"],
     },
     alternates: { canonical: "https://elv8now.com/returns" },
 };

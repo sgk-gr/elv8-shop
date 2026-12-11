@@ -37,11 +37,11 @@ const oswald = Oswald({
 export const metadata: Metadata = {
     metadataBase: new URL("https://elv8now.com"),
     title: {
-        default: "ELV8 Energy Drink Greece | Premium Ενεργειακό Ποτό Χωρίς Ζάχαρη",
+        default: "ELV8 Focus Drink | Φυσική Καφεΐνη 100mg & Zero Sugar",
         template: "%s | ELV8 Energy",
     },
     description:
-        "Ανακαλύψτε το κορυφαίο ελληνικό ενεργειακό ποτό ELV8 Energy. 0% ζάχαρη (Zero Sugar), με 200mg φυσική καφεΐνη, ηλεκτρολύτες, βιταμίνες & νοοτροπικά για μέγιστη απόδοση και εστίαση. Αγοράστε online στην Αθήνα & όλη την Ελλάδα!",
+        "Το ELV8 Focus Drink με 100mg φυσική καφεΐνη, 180mg L-θεανίνη, χολίνη, Panax Ginseng, βιταμίνες B6 & B12 και 95% έγχυμα πράσινου τσαγιού. Zero Sugar. Zero Calories. Big Ambitions.",
     keywords: [
         "ενεργειακο ποτο",
         "ενεργειακα ποτα",
@@ -77,15 +77,15 @@ export const metadata: Metadata = {
         locale: "el_GR",
         url: "https://elv8now.com",
         siteName: "ELV8 Energy Drink",
-        title: "ELV8 Energy Drink Greece | Premium Ενεργειακό Ποτό Χωρίς Ζάχαρη",
+        title: "ELV8 Focus Drink | Φυσική Καφεΐνη, L-Θεανίνη & Zero Sugar",
         description:
-            "Ανακαλύψτε το κορυφαίο ελληνικό ενεργειακό ποτό ELV8 Energy. 0% ζάχαρη (Zero Sugar), με 200mg φυσική καφεΐνη, ηλεκτρολύτες, βιταμίνες & πνευματική διαύγεια.",
+            "100mg φυσική καφεΐνη, 180mg L-θεανίνη, χολίνη, Panax Ginseng, βιταμίνες B6 & B12 και 95% έγχυμα πράσινου τσαγιού. Zero Sugar. Zero Calories.",
         images: [
             {
-                url: "/opengraph-image.png",
+                url: "/og-elv8.jpg",
                 width: 1200,
-                height: 675,
-                alt: "ELV8 Energy Drink",
+                height: 630,
+                alt: "ELV8 Strawberry Lemon Focus Drink",
             },
         ],
     },
@@ -93,10 +93,10 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         site: "@elv8energy",
         creator: "@elv8energy",
-        title: "ELV8 Energy Drink Greece | Premium Ενεργειακό Ποτό Χωρίς Ζάχαρη",
+        title: "ELV8 Focus Drink | Φυσική Καφεΐνη, L-Θεανίνη & Zero Sugar",
         description:
-            "0% ζάχαρη, με 200mg φυσική καφεΐνη, ηλεκτρολύτες, βιταμίνες & πνευματική διαύγεια για μέγιστη απόδοση.",
-        images: ["/opengraph-image.png"],
+            "100mg φυσική καφεΐνη, 180mg L-θεανίνη, χολίνη, Panax Ginseng, βιταμίνες B6 & B12. Zero Sugar. Zero Calories. Big Ambitions.",
+        images: ["/og-elv8.jpg"],
     },
     alternates: {
         canonical: "https://elv8now.com",

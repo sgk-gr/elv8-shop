@@ -8,6 +8,7 @@ export const metadata: Metadata = {
         title: "Privacy Policy | ELV8 Energy",
         description: "Information on how we protect your personal data (GDPR).",
         url: "https://elv8now.com/privacy",
+        images: ["/og-elv8.jpg"],
     },
     alternates: { canonical: "https://elv8now.com/privacy" },
     robots: { index: false, follow: false },

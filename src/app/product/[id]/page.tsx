@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
         const plainDescription = stripHtml(product.short_description || product.description || "")
             .slice(0, 160) || `Αγοράστε το ${productName} από το ELV8 Energy. Δωρεάν μεταφορικά άνω των 65€ σε όλη την Ελλάδα!`;
 
-        const image = product.images?.[0]?.src || `${BASE_URL}/opengraph-image.png`;
+        const image = product.images?.[0]?.src || `${BASE_URL}/og-elv8.jpg`;
         const canonicalUrl = `${BASE_URL}/product/${id}/`;
 
         return {

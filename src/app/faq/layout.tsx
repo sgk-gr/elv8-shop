@@ -8,6 +8,7 @@ export const metadata: Metadata = {
         title: "Frequently Asked Questions | ELV8 Energy",
         description: "Find answers to questions about orders, shipping, and ELV8 products.",
         url: "https://elv8now.com/faq",
+        images: ["/og-elv8.jpg"],
     },
     alternates: { canonical: "https://elv8now.com/faq" },
 };
