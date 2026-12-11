@@ -214,8 +214,8 @@ export default function HomeClient({
         >
           <div className="relative w-64 sm:w-80 md:w-96 h-[380px] sm:h-[480px] md:h-[540px]">
             <Image
-              src="/elv8-can-clean.png"
-              alt="ELV8 Energy Can"
+              src="/ELV8%20Strawberry%20Lemon%20%CF%83%CE%B5%20%CE%B4%CE%B9%CE%B1%CF%86%CE%B1%CE%BD%CE%AD%CF%82%20%CF%86%CF%8C%CE%BD%CF%84%CE%BF.png"
+              alt="ELV8 Strawberry Lemon Energy Can"
               fill
               priority
               className="object-contain drop-shadow-[0_25px_40px_rgba(0,0,0,0.3)]"
