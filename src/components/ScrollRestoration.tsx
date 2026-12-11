@@ -17,28 +17,49 @@ function ScrollRestorationInner() {
     const pathname = usePathname();
     const isFirstRender = useRef(true);
     const isPopState = useRef(false);
+    const currentPathRef = useRef(pathname);
+    const scrollPositions = useRef<Map<string, number>>(new Map());
 
     useEffect(() => {
         if (typeof window !== "undefined" && "scrollRestoration" in window.history) {
             window.history.scrollRestoration = "auto";
         }
 
+        const handleScroll = () => {
+            scrollPositions.current.set(currentPathRef.current, window.scrollY);
+        };
+
         const handlePopState = () => {
             isPopState.current = true;
         };
 
+        window.addEventListener("scroll", handleScroll, { passive: true });
         window.addEventListener("popstate", handlePopState);
-        return () => window.removeEventListener("popstate", handlePopState);
+        return () => {
+            window.removeEventListener("scroll", handleScroll);
+            window.removeEventListener("popstate", handlePopState);
+        };
     }, []);
 
     useEffect(() => {
         if (isFirstRender.current) {
             isFirstRender.current = false;
+            currentPathRef.current = pathname;
             return;
         }
 
+        currentPathRef.current = pathname;
+
         if (isPopState.current) {
             isPopState.current = false;
+            const savedY = scrollPositions.current.get(pathname);
+            if (typeof savedY === "number") {
+                window.scrollTo({ top: savedY, left: 0, behavior: "instant" });
+                const raf = requestAnimationFrame(() => {
+                    window.scrollTo({ top: savedY, left: 0, behavior: "instant" });
+                });
+                return () => cancelAnimationFrame(raf);
+            }
             return;
         }
 

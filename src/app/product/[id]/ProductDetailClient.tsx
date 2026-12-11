@@ -9,7 +9,7 @@ import { useAuth } from "@/context/AuthContext";
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, ChevronRight, Minus, Plus, Star, MessageSquare, X, Check, Send } from "lucide-react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+import { useSearchParams, useRouter } from "next/navigation";
 import {
     Tabs,
     TabsContent,
@@ -32,6 +32,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
     const { t, language } = useTranslation();
     const isEl = language === "el";
     const queryClient = useQueryClient();
+    const router = useRouter();
     const searchParams = useSearchParams();
     const backUrlParam = searchParams.get("backUrl");
     const [quantity, setQuantity] = useState(1);
@@ -223,13 +224,20 @@ export default function ProductDetailClient({ id }: { id: string }) {
 
     return (
         <main className="container mx-auto px-4 md:px-8 pt-28 pb-8 md:pt-36 md:pb-12">
-            <Link
-                href={backUrl}
+            <button
+                type="button"
+                onClick={() => {
+                    if (typeof window !== "undefined" && window.history.length > 1) {
+                        router.back();
+                    } else {
+                        router.push(backUrl);
+                    }
+                }}
                 className="inline-flex items-center gap-2 font-body text-xs font-bold uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors mb-12 group"
             >
                 <ChevronLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                 {t("product.back")}
-            </Link>
+            </button>
 
             <div className="grid lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20 items-start">
                 {/* Images */}
