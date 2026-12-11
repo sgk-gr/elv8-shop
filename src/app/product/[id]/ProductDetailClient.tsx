@@ -227,10 +227,13 @@ export default function ProductDetailClient({ id }: { id: string }) {
             <button
                 type="button"
                 onClick={() => {
-                    if (typeof window !== "undefined" && window.history.length > 1) {
-                        router.back();
-                    } else {
-                        router.push(backUrl);
+                    if (typeof window !== "undefined") {
+                        sessionStorage.setItem("elv8_restore_back", "1");
+                        if (window.history.length > 1) {
+                            router.back();
+                        } else {
+                            router.push(backUrl);
+                        }
                     }
                 }}
                 className="inline-flex items-center gap-2 font-body text-xs font-bold uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors mb-12 group"

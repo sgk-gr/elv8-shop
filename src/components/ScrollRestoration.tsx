@@ -18,7 +18,7 @@ function ScrollRestorationInner() {
     const isFirstRender = useRef(true);
     const isPopState = useRef(false);
     const currentPathRef = useRef(pathname);
-    const scrollPositions = useRef<Map<string, number>>(new Map());
+    const isNavigatingRef = useRef(false);
 
     useEffect(() => {
         if (typeof window !== "undefined" && "scrollRestoration" in window.history) {
@@ -26,7 +26,11 @@ function ScrollRestorationInner() {
         }
 
         const handleScroll = () => {
-            scrollPositions.current.set(currentPathRef.current, window.scrollY);
+            if (isNavigatingRef.current) return;
+            // Ignore accidental 0 during route transitions if we already had a scroll position
+            if (window.scrollY > 0) {
+                sessionStorage.setItem(`elv8_scroll_${currentPathRef.current}`, String(Math.round(window.scrollY)));
+            }
         };
 
         const handlePopState = () => {
@@ -49,35 +53,50 @@ function ScrollRestorationInner() {
         }
 
         currentPathRef.current = pathname;
+        const shouldRestoreBack =
+            isPopState.current || sessionStorage.getItem("elv8_restore_back") === "1";
 
-        if (isPopState.current) {
-            isPopState.current = false;
-            const savedY = scrollPositions.current.get(pathname);
-            if (typeof savedY === "number" && savedY > 0) {
+        isPopState.current = false;
+        sessionStorage.removeItem("elv8_restore_back");
+
+        if (shouldRestoreBack) {
+            const raw = sessionStorage.getItem(`elv8_scroll_${pathname}`);
+            const savedY = raw ? parseInt(raw, 10) : 0;
+            if (savedY > 0) {
+                isNavigatingRef.current = true;
                 const restore = () => {
                     window.scrollTo({ top: savedY, left: 0, behavior: "instant" });
                     document.documentElement.scrollTop = savedY;
                 };
                 restore();
                 const raf = requestAnimationFrame(restore);
-                const t1 = setTimeout(restore, 50);
-                const t2 = setTimeout(restore, 150);
+                const t1 = setTimeout(restore, 60);
+                const t2 = setTimeout(() => {
+                    restore();
+                    isNavigatingRef.current = false;
+                }, 180);
                 return () => {
                     cancelAnimationFrame(raf);
                     clearTimeout(t1);
                     clearTimeout(t2);
+                    isNavigatingRef.current = false;
                 };
             }
             return;
         }
 
+        isNavigatingRef.current = true;
         window.scrollTo({ top: 0, left: 0, behavior: "instant" });
         document.documentElement.scrollTop = 0;
         const raf = requestAnimationFrame(() => {
             window.scrollTo({ top: 0, left: 0, behavior: "instant" });
             document.documentElement.scrollTop = 0;
+            isNavigatingRef.current = false;
         });
-        return () => cancelAnimationFrame(raf);
+        return () => {
+            cancelAnimationFrame(raf);
+            isNavigatingRef.current = false;
+        };
     }, [pathname]);
 
     return null;
