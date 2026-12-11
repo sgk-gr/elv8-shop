@@ -14,7 +14,7 @@ export default function AboutClient() {
     <div className="min-h-screen bg-white text-slate-900 font-body overflow-x-hidden">
 
       {/* ================= 1. HERO SECTION ================= */}
-      <section className="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-white overflow-hidden">
+      <section className="relative pt-28 pb-12 md:pt-32 md:pb-16 bg-white overflow-hidden">
         {/* Soft Organic Background Blobs */}
         <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
           <div className="absolute -left-[10vw] top-[10%] w-[50vw] h-[50vw] bg-[#FF1D8E]/15 rounded-full blur-3xl" />
@@ -22,15 +22,15 @@ export default function AboutClient() {
         </div>
 
         <div className="container max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-10">
             
             {/* Left Copy */}
-            <div className="w-full lg:w-6/12 text-left space-y-6">
-              <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-black tracking-tight leading-[1.05] text-slate-900">
+            <div className="w-full lg:w-6/12 text-left space-y-4">
+              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-display font-black tracking-tight leading-[1.02] text-slate-900">
                 Made for <span className="text-[#FF1D8E]">Ambitious Minds.</span>
               </h1>
 
-              <div className="text-slate-600 text-base sm:text-lg leading-relaxed font-normal space-y-3">
+              <div className="text-slate-600 text-base sm:text-lg leading-relaxed font-normal space-y-2">
                 {isEl ? (
                   <>
                     <p>Οι μεγάλες ιδέες χρειάζονται συγκέντρωση. Οι μεγάλοι στόχοι χρειάζονται αφοσίωση.</p>
@@ -89,7 +89,7 @@ export default function AboutClient() {
                 <div className="absolute inset-x-0 -top-[30%] -bottom-[20%] z-10 flex items-center justify-center pointer-events-none">
                   <div className="relative w-[260px] sm:w-[300px] md:w-[320px] h-[520px] sm:h-[580px] md:h-[620px]">
                     <Image
-                      src="/elv8-can-clean.png"
+                      src="/ELV8%20Strawberry%20Lemon%20%CF%83%CE%B5%20%CE%B4%CE%B9%CE%B1%CF%86%CE%B1%CE%BD%CE%AD%CF%82%20%CF%86%CF%8C%CE%BD%CF%84%CE%BF.png"
                       alt="ELV8 Strawberry Lemon Energy Drink"
                       fill
                       priority
@@ -107,27 +107,27 @@ export default function AboutClient() {
 
       {/* ================= 2. HIGHLIGHTS BAR ================= */}
       <section className="py-10 bg-[#FDE047] text-black border-y border-black/10">
-        <div className="container max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div className="container max-w-7xl mx-auto px-6 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
           <div className="space-y-1">
-            <p className="text-3xl sm:text-4xl font-black font-display">100%</p>
+            <p className="text-3xl sm:text-4xl font-black font-display flex items-center justify-center min-h-[2.5rem]">100%</p>
             <p className="text-xs sm:text-sm font-bold uppercase tracking-wider">
               {isEl ? "Φυσική Καφεΐνη" : "Natural Caffeine"}
             </p>
           </div>
           <div className="space-y-1">
-            <p className="text-3xl sm:text-4xl font-black font-display">0g</p>
+            <p className="text-3xl sm:text-4xl font-black font-display flex items-center justify-center min-h-[2.5rem]">0g</p>
             <p className="text-xs sm:text-sm font-bold uppercase tracking-wider">
               Zero Sugar
             </p>
           </div>
           <div className="space-y-1">
-            <p className="text-3xl sm:text-4xl font-black font-display">{isEl ? "ΒΙΤΑΜΙΝΕΣ B6-B12" : "VITAMINS B6-B12"}</p>
+            <p className="text-base sm:text-[28px] lg:text-[22px] xl:text-[28px] font-black font-display whitespace-nowrap flex items-center justify-center min-h-[2.5rem]">{isEl ? "ΒΙΤΑΜΙΝΕΣ B6-B12" : "VITAMINS B6-B12"}</p>
             <p className="text-xs sm:text-sm font-bold uppercase tracking-wider">
               {isEl ? "Απαραίτητες Βιταμίνες" : "Essential Vitamins"}
             </p>
           </div>
           <div className="space-y-1">
-            <p className="text-3xl sm:text-4xl font-black font-display">⚡</p>
+            <p className="text-3xl sm:text-4xl font-black font-display flex items-center justify-center min-h-[2.5rem]">⚡</p>
             <p className="text-xs sm:text-sm font-bold uppercase tracking-wider">
               {isEl ? "Έξυπνη Σύνθεση" : "Smart Blend"}
             </p>
