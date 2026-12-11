@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { toast } from "sonner";
+import { Brain } from "lucide-react";
 import ProductCarousel from "@/components/ProductCarousel";
 import EnergyButton from "@/components/EnergyButton";
 import { useCart } from "@/context/CartContext";
@@ -282,8 +283,8 @@ export default function HomeClient({
                     {isEl ? "Φυσική Καφεΐνη" : "Natural Caffeine"}
                   </span>{" "}
                   {isEl 
-                    ? "σας δίνει μια άμεση ώθηση ενέργειας, ενισχύει τη γνωστική λειτουργία και ενεργοποιεί το Hustle Mode σας!"
-                    : "gives you an instant boost of energy, increases brain function & gets your Hustle Mode On!"}
+                    ? "100 mg φυσικής καφεΐνης, σε μια αναζωογονητική βάση πράσινου τσαγιού. Για τις απαιτητικές στιγμές της ημέρας σου."
+                    : "100 mg of natural caffeine in a refreshing green tea base. For the demanding moments of your day."}
                 </p>
               </div>
 
@@ -300,50 +301,41 @@ export default function HomeClient({
                 </div>
                 <p className="text-black text-base sm:text-lg md:text-[18px] lg:text-[19px] font-normal leading-relaxed m-0 text-left">
                   <span className="font-bold">
-                    {isEl ? "Βιταμίνη B6 & B12" : "Vitamin B6 & B12"}
+                    {isEl ? "Απαραίτητες Βιταμίνες" : "Essential Vitamins"}
                   </span>{" "}
                   {isEl 
-                    ? "όπως η B2 βοηθούν το σώμα σας να παράγει φυσική ενέργεια μετατρέποντας το λίπος. Η B6 βελτιώνει τη λειτουργία του εγκεφάλου και η B12 καταπολεμά την κόπωση."
-                    : "like B2 enable your body to create natural energy by converting body fat into Glucose. B6 Improves brain & immune function. B12 helps combat fatigue."}
+                    ? "Οι βιταμίνες B6 και B12 συμβάλλουν στη φυσιολογική ψυχολογική λειτουργία και στη μείωση της κόπωσης."
+                    : "Vitamins B6 and B12 contribute to normal psychological function and to the reduction of tiredness and fatigue."}
                 </p>
               </div>
 
-              {/* Feature 3: Taurine */}
+              {/* Feature 3: Smart Blend */}
               <div className="flex items-center gap-6 sm:gap-7">
                 <div className="w-[68px] h-[68px] sm:w-[74px] sm:h-[74px] rounded-full border-[3px] border-black flex items-center justify-center shrink-0 bg-transparent">
-                  <svg viewBox="0 0 24 24" fill="currentColor" className="w-9 h-9 sm:w-10 sm:h-10 text-black">
-                    <circle cx="12" cy="12" r="3" />
-                    <circle cx="19" cy="6" r="2.5" />
-                    <circle cx="5" cy="6" r="2.5" />
-                    <circle cx="19" cy="18" r="2.5" />
-                    <circle cx="5" cy="18" r="2.5" />
-                    <path d="M12 12L19 6M12 12L5 6M12 12L19 18M12 12L5 18" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-                  </svg>
+                  <Brain className="w-9 h-9 sm:w-10 sm:h-10 text-black" />
                 </div>
                 <p className="text-black text-base sm:text-lg md:text-[18px] lg:text-[19px] font-normal leading-relaxed m-0 text-left">
                   <span className="font-bold">
-                    {isEl ? "L-Θεανίνη" : "L-Theanine"}
+                    {isEl ? "Έξυπνη Σύνθεση" : "Smart Blend"}
                   </span>{" "}
                   {isEl 
-                    ? "οξύνει τη γνωστική απόδοση, κρατώντας σας συγκεντρωμένους, σε εγρήγορση και παραγωγικούς κατά τις πιο απαιτητικές ώρες της ημέρας σας."
-                    : "sharpen cognitive performance, keeping you focused, alert and productive during the most demanding hours of your day."}
+                    ? "180 mg L-θεανίνης, 250 mg διτρυγικής χολίνης και 100 mg Panax Ginseng. Τρία ξεχωριστά συστατικά σε μία μοναδική φόρμουλα."
+                    : "180 mg L-theanine, 250 mg choline bitartrate and 100 mg Panax Ginseng. Three distinct ingredients in one unique formula."}
                 </p>
               </div>
 
-              {/* Feature 4: Niacin */}
+              {/* Feature 4: Zero Sugar */}
               <div className="flex items-center gap-6 sm:gap-7">
                 <div className="w-[68px] h-[68px] sm:w-[74px] sm:h-[74px] rounded-full border-[3px] border-black flex items-center justify-center shrink-0 bg-transparent">
-                  <svg viewBox="0 0 24 24" fill="currentColor" className="w-9 h-9 sm:w-10 sm:h-10 text-black">
-                    <path d="M12 3l-8 9h5v9h6v-9h5l-8-9z" />
-                  </svg>
+                  <span className="font-bold text-[30px] sm:text-[34px] text-black leading-none font-sans">0</span>
                 </div>
                 <p className="text-black text-base sm:text-lg md:text-[18px] lg:text-[19px] font-normal leading-relaxed m-0 text-left">
                   <span className="font-bold">
-                    {isEl ? "Μηδενική Ζάχαρη" : "Zero Sugar"}
+                    Zero Sugar. Zero Calories.
                   </span>{" "}
                   {isEl 
-                    ? "επιτρέπει τη σταδιακή αποδέσμευση ενέργειας χωρίς απότομες αυξομειώσεις (spikes) και crash. Σταθερό, καθαρό καύσιμο για μέγιστη απόδοση όλη μέρα."
-                    : "enables a slow release of energy, no spikes, no crash. Just steady, clean fuel that keeps you at peak performance all day long."}
+                    ? "Μηδενική ζάχαρη, μηδενικές θερμίδες, φυσικά αρώματα και 95% έγχυμα πράσινου τσαγιού. Χωρίς συμβιβασμούς στη γεύση."
+                    : "Zero sugar, zero calories, natural flavours and 95% green tea infusion. No compromises on taste."}
                 </p>
               </div>
 
