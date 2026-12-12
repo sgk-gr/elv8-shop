@@ -2,9 +2,69 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
 import { Zap, ShieldCheck, Sparkles, Heart, ArrowRight, Laptop, Dumbbell, Sun, Brain, Smile, CheckCircle2 } from "lucide-react";
 import WholesaleForm from "@/components/WholesaleForm";
 import { useTranslation } from "@/context/LanguageContext";
+
+type CreatorCardProps = {
+  name: string;
+  role: string;
+  bio: string;
+  isEl: boolean;
+  image?: string;
+  hoverBorder: string;
+  roleClass: string;
+  tagline?: string;
+};
+
+function CreatorCard({ name, role, bio, isEl, image, hoverBorder, roleClass, tagline }: CreatorCardProps) {
+  const [expanded, setExpanded] = useState(false);
+
+  return (
+    <div className="flex flex-col items-center text-center space-y-6 group">
+      <div className={`relative w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-slate-100 ${hoverBorder} transition-colors duration-500 shadow-xl bg-slate-100 ${image ? "" : "flex items-center justify-center"}`}>
+        {image ? (
+          <Image
+            src={image}
+            alt={`${name} - ELV8`}
+            fill
+            className="object-cover object-top"
+            sizes="(max-width: 640px) 192px, 256px"
+          />
+        ) : (
+          <svg viewBox="0 0 100 100" className="w-full h-full text-slate-300" fill="currentColor">
+            <circle cx="50" cy="38" r="22" />
+            <ellipse cx="50" cy="90" rx="35" ry="28" />
+          </svg>
+        )}
+      </div>
+      <div className="space-y-2 w-full">
+        <h3 className="text-2xl font-black font-display text-slate-900">
+          {name}
+        </h3>
+        <p className={`font-bold text-sm uppercase tracking-widest ${roleClass}`}>
+          {role}
+        </p>
+        <p className={`text-slate-600 text-sm max-w-md mx-auto leading-relaxed ${expanded ? "" : "line-clamp-3"}`}>
+          {bio}
+        </p>
+        <button
+          type="button"
+          onClick={() => setExpanded((v) => !v)}
+          className="text-[#FF1D8E] text-xs font-bold tracking-wide hover:underline"
+        >
+          {expanded ? (isEl ? "Λιγότερα" : "Less") : (isEl ? "Περισσότερα" : "More")}
+        </button>
+        {tagline && (
+          <p className="text-[#FF1D8E] font-bold text-sm tracking-wide pt-1">
+            {tagline}
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}
 
 export default function AboutClient() {
   const { t, language } = useTranslation();
@@ -420,9 +480,9 @@ export default function AboutClient() {
       </section>
 
       {/* ================= 5.5. MEET THE CREATORS ================= */}
-      <section className="py-20 sm:py-28 bg-white relative">
+      <section className="py-14 sm:py-20 bg-white relative">
         <div className="container max-w-6xl mx-auto px-6">
-          <div className="text-center space-y-4 mb-16">
+          <div className="text-center space-y-4 mb-10">
             <h2 className="text-3xl sm:text-5xl font-black font-display tracking-tight text-slate-900">
               {isEl ? "Γνωρίστε τους Δημιουργούς" : "Meet the Creators"}
             </h2>
@@ -435,78 +495,62 @@ export default function AboutClient() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-start justify-center max-w-5xl mx-auto">
-            {/* Creator 1 */}
-            <div className="flex flex-col items-center text-center space-y-6 group">
-              <div className="relative w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-slate-100 group-hover:border-[#FF1D8E] transition-colors duration-500 shadow-xl bg-slate-100">
-                <Image
-                  src="/dim.png"
-                  alt="Δημήτρης - Συνιδρυτής ELV8"
-                  fill
-                  className="object-cover object-top"
-                  sizes="(max-width: 640px) 192px, 256px"
-                />
-              </div>
-              <div className="space-y-3">
-                <h3 className="text-2xl font-black font-display text-slate-900">
-                  Δημήτρης
-                </h3>
-                <p className="text-[#FF1D8E] font-bold text-sm uppercase tracking-widest">
-                  {isEl ? "Επιστήμονας Άσκησης & Διαιτολόγος, PhD(c)" : "Exercise Scientist & Dietitian, PhD(c)"}
-                </p>
-                <div className="text-slate-600 text-sm max-w-md mx-auto leading-relaxed space-y-3">
-                  {isEl ? (
-                    <>
-                      <p>Η ιδέα του ELV8 γεννήθηκε από μια προσωπική ανάγκη. Ανάμεσα στη μελέτη για το διδακτορικό μου, τα γυρίσματα του podcast και τις καθημερινές προπονήσεις, αναζητούσα κάτι περισσότερο από ένα συμβατικό ενεργειακό ποτό: συγκέντρωση και σταθερή ενέργεια για να αποδίδω στο μέγιστο, πνευματικά και σωματικά.</p>
-                      <p>Έτσι, μαζί με την ομάδα μου, δημιουργήσαμε το ELV8. Ένα Focus Drink εμπνευσμένο από τις πραγματικές ανάγκες ανθρώπων με μεγάλες ιδέες και ακόμη μεγαλύτερες φιλοδοξίες.</p>
-                    </>
-                  ) : (
-                    <>
-                      <p>The idea for ELV8 was born out of a personal need. Between my PhD research, podcast recordings and daily training sessions, I was looking for something more than a conventional energy drink: focus and steady energy to perform at my best, mentally and physically.</p>
-                      <p>So, together with my team, we created ELV8. A Focus Drink inspired by the real needs of people with big ideas and even bigger ambitions.</p>
-                    </>
-                  )}
-                </div>
-                <p className="text-[#FF1D8E] font-bold text-sm tracking-wide pt-1">
-                  I wanted something better. So we created it.
-                </p>
-              </div>
-            </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16 items-start justify-center max-w-5xl mx-auto">
+            <CreatorCard
+              isEl={isEl}
+              name="Δημήτρης"
+              image="/dim.png"
+              hoverBorder="group-hover:border-[#FF1D8E]"
+              roleClass="text-[#FF1D8E]"
+              role={isEl ? "Επιστήμονας Άσκησης & Διαιτολόγος, PhD(c)" : "Exercise Scientist & Dietitian, PhD(c)"}
+              bio={
+                isEl
+                  ? "Η ιδέα του ELV8 γεννήθηκε από μια προσωπική ανάγκη. Ανάμεσα στη μελέτη για το διδακτορικό μου, τα γυρίσματα του podcast και τις καθημερινές προπονήσεις, αναζητούσα κάτι περισσότερο από ένα συμβατικό ενεργειακό ποτό: συγκέντρωση και σταθερή ενέργεια για να αποδίδω στο μέγιστο, πνευματικά και σωματικά. Έτσι, μαζί με την ομάδα μου, δημιουργήσαμε το ELV8. Ένα Focus Drink εμπνευσμένο από τις πραγματικές ανάγκες ανθρώπων με μεγάλες ιδέες και ακόμη μεγαλύτερες φιλοδοξίες."
+                  : "The idea for ELV8 was born out of a personal need. Between my PhD research, podcast recordings and daily training sessions, I was looking for something more than a conventional energy drink: focus and steady energy to perform at my best, mentally and physically. So, together with my team, we created ELV8. A Focus Drink inspired by the real needs of people with big ideas and even bigger ambitions."
+              }
+              tagline="I wanted something better. So we created it."
+            />
 
-            {/* Creator 2 */}
-            <div className="flex flex-col items-center text-center space-y-6 group">
-              <div className="relative w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-slate-100 group-hover:border-[#FDE047] transition-colors duration-500 shadow-xl bg-slate-100">
-                <Image
-                  src="/gian.png"
-                  alt="Γιάννης - Συνιδρυτής ELV8"
-                  fill
-                  className="object-cover object-top"
-                  sizes="(max-width: 640px) 192px, 256px"
-                />
-              </div>
-              <div className="space-y-3">
-                <h3 className="text-2xl font-black font-display text-slate-900">
-                  Γιάννης
-                </h3>
-                <p className="text-slate-900 font-bold text-sm uppercase tracking-widest">
-                  {isEl ? "Content Creator" : "Content Creator"}
-                </p>
-                <div className="text-slate-600 text-sm max-w-md mx-auto leading-relaxed space-y-3">
-                  {isEl ? (
-                    <>
-                      <p>Είμαι χρόνια content creator, ίσως με έχει πάρει το μάτι σας στο ίντερνετ. Τώρα θα αναρωτιέστε τι ακριβώς προσφέρω στην ομάδα του ELV8. Δεν ξέρω.</p>
-                      <p>Αυτό που ξέρω είναι ότι έψαχνα κάτι να πίνω στα livestreams, δεν υπήρχε κάτι αντίστοιχο, οπότε έπρεπε να το φτιάξουμε από την αρχή.</p>
-                    </>
-                  ) : (
-                    <>
-                      <p>I have been a content creator for years — you may have spotted me online. Now you are probably wondering what exactly I bring to the ELV8 team. I don't know.</p>
-                      <p>What I do know is that I was looking for something to drink during my livestreams, nothing like it existed, so we had to build it from scratch.</p>
-                    </>
-                  )}
-                </div>
-              </div>
-            </div>
+            <CreatorCard
+              isEl={isEl}
+              name="Γιάννης"
+              image="/gian.png"
+              hoverBorder="group-hover:border-[#FDE047]"
+              roleClass="text-slate-900"
+              role="Content Creator"
+              bio={
+                isEl
+                  ? "Είμαι χρόνια content creator, ίσως με έχει πάρει το μάτι σας στο ίντερνετ. Τώρα θα αναρωτιέστε τι ακριβώς προσφέρω στην ομάδα του ELV8. Δεν ξέρω. Αυτό που ξέρω είναι ότι έψαχνα κάτι να πίνω στα livestreams, δεν υπήρχε κάτι αντίστοιχο, οπότε έπρεπε να το φτιάξουμε από την αρχή."
+                  : "I have been a content creator for years — you may have spotted me online. Now you are probably wondering what exactly I bring to the ELV8 team. I don't know. What I do know is that I was looking for something to drink during my livestreams, nothing like it existed, so we had to build it from scratch."
+              }
+            />
 
+            <CreatorCard
+              isEl={isEl}
+              name="Σπύρος Κ"
+              hoverBorder="group-hover:border-[#FF1D8E]"
+              roleClass="text-[#FF1D8E]"
+              role="MSc — Co-Founder, Cardiac Scientist"
+              bio={
+                isEl
+                  ? "Από το 2018 εργάζομαι ως Cardiac Scientist στο NHS της Αγγλίας (εγγεγραμμένος στο HCPC, πιστοποιημένος από το BHRS) και ασχολούμαι με τους αγώνες αυτοκινήτων. Μέσα από απαιτητικές βάρδιες και πίστες, έψαχνα καθαρή ενέργεια και focus χωρίς ζάχαρη ή «κρασαρίσματα». Έτσι γεννήθηκε το ELV8."
+                  : "Since 2018 I have been working as a Cardiac Scientist at the NHS in England (registered with the HCPC, certified by the BHRS), and I am also involved in motorsport. Through demanding shifts and race tracks, I was looking for clean energy and focus without sugar or crashes. That is how ELV8 was born."
+              }
+            />
+
+            <CreatorCard
+              isEl={isEl}
+              name="Ανδρέας"
+              image="/an.JPG"
+              hoverBorder="group-hover:border-[#FDE047]"
+              roleClass="text-slate-900"
+              role={isEl ? "Κωμικός" : "Comedian"}
+              bio={
+                isEl
+                  ? "Είμαι κωμικός και η δουλειά μου είναι να γράφω αστεία και να προσπαθώ να θυμάμαι να τα λέω στη σκηνή. Τι σχέση έχω με το ELV8; Ήθελα ένα νόστιμο, healthy drink που να με βοηθάει να συγκεντρώνομαι και να δουλεύω, χωρίς να αισθάνομαι ότι πίνω κάτι που θα έπρεπε να καταναλώνεται υπό ιατρική παρακολούθηση. Δεν το βρίσκαμε, οπότε το φτιάξαμε."
+                  : "I am a comedian and my job is to write jokes and try to remember to tell them on stage. What do I have to do with ELV8? I wanted a tasty, healthy drink that helps me focus and work, without feeling like I am drinking something that should be consumed under medical supervision. We could not find it, so we made it."
+              }
+            />
           </div>
         </div>
       </section>
