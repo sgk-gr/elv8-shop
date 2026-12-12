@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import WholesaleForm from "@/components/WholesaleForm";
-import { CheckCircle2, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useTranslation } from "@/context/LanguageContext";
 
 export default function B2BWholesaleClient() {
@@ -104,16 +104,6 @@ export default function B2BWholesaleClient() {
                   )}
                 </p>
               </div>
-              <ul className="space-y-2 text-xs font-semibold text-slate-700 z-10 mt-5">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E] shrink-0" />
-                  {isEl ? "Επιτραπέζια Stand Πάγκου" : "Branded Counter Display Units"}
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E] shrink-0" />
-                  {isEl ? "Προνομιακή Τιμολόγηση Κιβωτίου" : "High Margin Case Pricing"}
-                </li>
-              </ul>
               <p className="mt-auto pt-5 text-[#FF1D8E] text-xs font-bold tracking-wide z-10">
                 Built for Performance. Made for Focus.
               </p>
@@ -140,16 +130,6 @@ export default function B2BWholesaleClient() {
                   )}
                 </p>
               </div>
-              <ul className="space-y-2 text-xs font-semibold text-slate-100 z-10 mt-5">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
-                  {isEl ? "Γρήγορη Παράδοση σε 24-48 ώρες" : "Fast 24-48h Restock Delivery"}
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
-                  {isEl ? "Υψηλή Συχνότητα Πωλήσεων" : "High Frequency Repeat Sales"}
-                </li>
-              </ul>
               <p className="mt-auto pt-5 text-white text-xs font-bold tracking-wide z-10">
                 Stand Out. Think Different.
               </p>
@@ -209,16 +189,6 @@ export default function B2BWholesaleClient() {
                   )}
                 </p>
               </div>
-              <ul className="space-y-2 text-xs font-semibold text-slate-700 z-10 mt-5">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E] shrink-0" />
-                  {isEl ? "Κλιμακωτές Τιμές Παλέτας" : "Full Pallet Tiered Pricing"}
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E] shrink-0" />
-                  {isEl ? "Προσωπικός Σύμβουλος Συνεργασίας" : "Dedicated Key Account Rep"}
-                </li>
-              </ul>
               <p className="mt-auto pt-5 text-[#FF1D8E] text-xs font-bold tracking-wide z-10">
                 Big Opportunities. Bigger Ambitions.
               </p>
