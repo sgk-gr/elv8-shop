@@ -25,44 +25,16 @@ export default function B2BWholesaleClient() {
             {/* Left Copy */}
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
               <h1 className="text-4xl sm:text-6xl xl:text-7xl font-black font-display tracking-tight text-slate-900 leading-none">
-                {isEl ? (
-                  <>Απογειώστε την Επιχείρησή σας με το <span className="text-[#FF1D8E]">ELV8 Energy</span></>
-                ) : (
-                  <>Fuel Your Business With <span className="text-[#FF1D8E]">ELV8 Energy</span></>
-                )}
+                Let&apos;s <span className="text-[#FF1D8E]">Grow</span> Together.
               </h1>
 
               <p className="text-slate-600 text-base sm:text-xl max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
                 {isEl ? (
-                  "Γίνετε μέλος του ταχύτερα αναπτυσσόμενου κινήματος καθαρής ενέργειας. Συνεργαστείτε απευθείας με το ELV8 για να προμηθεύσετε τα γυμναστήρια, τα σούπερ μάρκετ, τα περίπτερα ή το δίκτυο διανομής σας με υψηλού κέρδους premium ενεργειακά ποτά."
+                  "Φέρε το ELV8 στην επιχείρησή σου και γίνε μέρος μιας νέας φιλοσοφίας γύρω από τη συγκέντρωση, την παραγωγικότητα και την ανθρώπινη απόδοση. Ένα premium Focus Drink με ξεχωριστή λειτουργική σύνθεση, σύγχρονη αισθητική και ελληνική ταυτότητα, σχεδιασμένο για τις απαιτήσεις του σημερινού καταναλωτή. Είτε διαθέτεις γυμναστήριο, café, supermarket, περίπτερο, κατάστημα συμπληρωμάτων ή δίκτυο διανομής, θέλουμε να αναπτυχθούμε μαζί σου. Big Ambitions. Strong Partnerships."
                 ) : (
-                  "Join the fastest-growing clean energy movement in Europe. Partner directly with ELV8 to stock your gyms, supermarkets, kiosks, or distribution network with high-margin premium energy cans."
+                  "Bring ELV8 to your business and become part of a new philosophy around focus, productivity and human performance. A premium Focus Drink with a distinct functional formula, modern aesthetics and Greek identity, designed for the demands of today's consumer. Whether you run a gym, café, supermarket, kiosk, supplement store or distribution network, we want to grow together. Big Ambitions. Strong Partnerships."
                 )}
               </p>
-
-              {/* High-level Partner Stats */}
-              <div className="grid grid-cols-3 gap-4 pt-4 border-t border-slate-200 max-w-lg mx-auto lg:mx-0 text-left">
-                <div>
-                  <span className="block text-2xl sm:text-3xl font-black text-slate-900 font-display">200mg</span>
-                  <span className="text-xs text-slate-500 font-medium">
-                    {isEl ? "Φυσική Καφεΐνη" : "Natural Caffeine"}
-                  </span>
-                </div>
-                <div>
-                  <span className="block text-2xl sm:text-3xl font-black text-[#FF1D8E] font-display">
-                    {isEl ? "Υψηλό" : "High"}
-                  </span>
-                  <span className="text-xs text-slate-500 font-medium">
-                    {isEl ? "Περιθώριο Κέρδους" : "Profit Margins"}
-                  </span>
-                </div>
-                <div>
-                  <span className="block text-2xl sm:text-3xl font-black text-slate-900 font-display">24-48h</span>
-                  <span className="text-xs text-slate-500 font-medium">
-                    {isEl ? "Γρήγορη Αποστολή" : "Fast Dispatch"}
-                  </span>
-                </div>
-              </div>
 
               <div className="pt-6 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
                 <a
@@ -79,8 +51,8 @@ export default function B2BWholesaleClient() {
             <div className="lg:col-span-5 flex justify-center relative">
               <div className="relative w-[300px] sm:w-[380px] h-[460px] sm:h-[540px]">
                 <Image
-                  src="/elv8-can-clean.png"
-                  alt="ELV8 Energy Wholesale Can"
+                  src="/ELV8%20Strawberry%20Lemon%20%CF%83%CE%B5%20%CE%B4%CE%B9%CE%B1%CF%86%CE%B1%CE%BD%CE%AD%CF%82%20%CF%86%CF%8C%CE%BD%CF%84%CE%BF.png"
+                  alt="ELV8 Focus Drink 330ml"
                   fill
                   priority
                   className="object-contain drop-shadow-[0_25px_45px_rgba(255,29,142,0.3)]"
