@@ -70,99 +70,158 @@ export default function B2BWholesaleClient() {
           
           <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
             <h2 className="text-3xl sm:text-5xl font-black font-display tracking-tight text-slate-900">
-              {isEl ? (
-                <>Σχεδιασμένο για Κάθε <span className="text-[#FF1D8E]">Κανάλι Λιανικής</span></>
-              ) : (
-                <>Tailored For Every <span className="text-[#FF1D8E]">Retail Channel</span></>
-              )}
+              Built for <span className="text-[#FF1D8E]">Every Business.</span>
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">
               {isEl ? (
-                "Είτε λειτουργείτε ένα μεμονωμένο γυμναστήριο είτε μια εθνική αλυσίδα λιανικής, το ELV8 προσφέρει προσαρμοσμένες κατηγορίες χονδρικής."
+                <>Από ανεξάρτητα γυμναστήρια και premium cafés μέχρι supermarkets, περίπτερα και μεγάλες αλυσίδες λιανικής. Το ELV8 φέρνει μια διαφορετική πρόταση στην αγορά των λειτουργικών ροφημάτων. Με ξεχωριστή σύνθεση, σύγχρονη αισθητική και ευέλικτες επιλογές χονδρικής, προσαρμοσμένες στις ανάγκες της επιχείρησής σου. <strong>Your Business. Our Ambition.</strong></>
               ) : (
-                "Whether you operate a single boutique gym or a nationwide retail chain, ELV8 offers customized wholesale tiers."
+                <>From independent gyms and premium cafés to supermarkets, kiosks and large retail chains. ELV8 brings a different proposition to the functional drinks market. With a distinctive formula, modern aesthetics and flexible wholesale options tailored to your business needs. <strong>Your Business. Our Ambition.</strong></>
               )}
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
             {/* Channel 1 */}
-            <div className="bg-slate-50 border border-slate-200 rounded-3xl p-8 space-y-6 flex flex-col justify-between text-left shadow-sm hover:shadow-md transition-all relative overflow-hidden">
+            <div className="bg-slate-50 border border-slate-200 rounded-3xl p-7 flex flex-col text-left shadow-sm hover:shadow-md transition-all relative overflow-hidden">
               <div className="space-y-3 z-10">
-                <h3 className="text-2xl font-black font-display text-slate-900">
+                <h3 className="text-xl font-black font-display text-slate-900">
                   {isEl ? "Γυμναστήρια & Fitness" : "Gyms & Fitness Centers"}
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
                   {isEl ? (
-                    "Ιδανική επιλογή για αγορά πριν και μετά την προπόνηση. Αυξήστε τα έσοδα του γυμναστηρίου σας ανά μέλος με το καθαρό ενεργειακό ποτό ELV8."
+                    "Πρόσφερε στα μέλη σου κάτι περισσότερο. Ένα premium Focus Drink για τις στιγμές που η συγκέντρωση, η πειθαρχία και η απόδοση έχουν σημασία."
                   ) : (
-                    "High impulse purchases pre and post workout. Increase your gym revenue per member with ELV8 clean energy."
+                    "Offer your members something more. A premium Focus Drink for the moments when focus, discipline and performance matter."
+                  )}
+                </p>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  {isEl ? (
+                    "Εμπλούτισε την προϊοντική γκάμα του γυμναστηρίου σου με μια ξεχωριστή πρόταση που ανταποκρίνεται στις ανάγκες του σύγχρονου fitness κοινού και δημιουργεί νέες ευκαιρίες πωλήσεων."
+                  ) : (
+                    "Enrich your gym's product range with a distinctive option that meets the needs of today's fitness audience and creates new sales opportunities."
                   )}
                 </p>
               </div>
-              <ul className="space-y-2 text-xs font-semibold text-slate-700 z-10">
+              <ul className="space-y-2 text-xs font-semibold text-slate-700 z-10 mt-5">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E] shrink-0" />
                   {isEl ? "Επιτραπέζια Stand Πάγκου" : "Branded Counter Display Units"}
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E] shrink-0" />
                   {isEl ? "Προνομιακή Τιμολόγηση Κιβωτίου" : "High Margin Case Pricing"}
                 </li>
               </ul>
+              <p className="mt-auto pt-5 text-[#FF1D8E] text-xs font-bold tracking-wide z-10">
+                Built for Performance. Made for Focus.
+              </p>
             </div>
 
             {/* Channel 2 */}
-            <div className="bg-[#FF1D8E] text-white rounded-3xl p-8 space-y-6 flex flex-col justify-between text-left shadow-lg relative overflow-hidden">
+            <div className="bg-[#FF1D8E] text-white rounded-3xl p-7 flex flex-col text-left shadow-lg relative overflow-hidden">
               <div className="space-y-3 z-10">
-                <h3 className="text-2xl font-black font-display text-white">
-                  {isEl ? "Μίνι Μάρκετ & Περίπτερα" : "Kiosks & Convenience"}
+                <h3 className="text-xl font-black font-display text-white">
+                  {isEl ? "Supermarkets, Μίνι Μάρκετ & Περίπτερα" : "Supermarkets, Convenience Stores & Kiosks"}
                 </h3>
                 <p className="text-slate-100 text-sm leading-relaxed">
                   {isEl ? (
-                    "Ξεχωρίστε στα ψυγεία με τα εντυπωσιακά, ζωντανά χρώματα των κουτιών ELV8 και κερδίστε την προτίμηση των πελατών."
+                    "Φέρε μια νέα κατηγορία λειτουργικών ροφημάτων στα ψυγεία σου. Με ξεχωριστή αισθητική, καινοτόμο σύνθεση και premium ταυτότητα, το ELV8 απευθύνεται στον σύγχρονο καταναλωτή που αναζητά κάτι διαφορετικό."
                   ) : (
-                    "Stand out in cold beverage fridges with vibrant eye-catching cans and instant customer brand recognition."
+                    "Bring a new category of functional drinks to your fridges. With distinctive aesthetics, an innovative formula and a premium identity, ELV8 speaks to the modern consumer looking for something different."
+                  )}
+                </p>
+                <p className="text-slate-100 text-sm leading-relaxed">
+                  {isEl ? (
+                    "Διαφοροποίησε την προϊοντική σου γκάμα και δημιούργησε νέες εμπορικές ευκαιρίες με ένα ελληνικό Focus Drink με διεθνείς φιλοδοξίες."
+                  ) : (
+                    "Differentiate your product range and create new commercial opportunities with a Greek Focus Drink with international ambitions."
                   )}
                 </p>
               </div>
-              <ul className="space-y-2 text-xs font-semibold text-slate-100 z-10">
+              <ul className="space-y-2 text-xs font-semibold text-slate-100 z-10 mt-5">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-white" />
+                  <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
                   {isEl ? "Γρήγορη Παράδοση σε 24-48 ώρες" : "Fast 24-48h Restock Delivery"}
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-white" />
+                  <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
                   {isEl ? "Υψηλή Συχνότητα Πωλήσεων" : "High Frequency Repeat Sales"}
                 </li>
               </ul>
+              <p className="mt-auto pt-5 text-white text-xs font-bold tracking-wide z-10">
+                Stand Out. Think Different.
+              </p>
             </div>
 
             {/* Channel 3 */}
-            <div className="bg-slate-50 border border-slate-200 rounded-3xl p-8 space-y-6 flex flex-col justify-between text-left shadow-sm hover:shadow-md transition-all relative overflow-hidden">
+            <div className="bg-slate-50 border border-slate-200 rounded-3xl p-7 flex flex-col text-left shadow-sm hover:shadow-md transition-all relative overflow-hidden">
               <div className="space-y-3 z-10">
-                <h3 className="text-2xl font-black font-display text-slate-900">
+                <h3 className="text-xl font-black font-display text-slate-900">
+                  {isEl ? "Χώροι Εστίασης & Εταιρείες" : "HoReCa & Offices"}
+                </h3>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  {isEl ? (
+                    "Από σύγχρονα cafés, brunch spots και χώρους εστίασης μέχρι εταιρικά γραφεία και coworking spaces."
+                  ) : (
+                    "From modern cafés, brunch spots and dining venues to corporate offices and coworking spaces."
+                  )}
+                </p>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  {isEl ? (
+                    "Πρόσφερε στους πελάτες και τους εργαζομένους σου ένα premium Focus Drink που ταιριάζει στον σύγχρονο τρόπο ζωής, με ξεχωριστή λειτουργική σύνθεση, απολαυστική γεύση και μηδενική ζάχαρη."
+                  ) : (
+                    "Offer your customers and employees a premium Focus Drink that fits the modern lifestyle, with a distinctive functional formula, great taste and zero sugar."
+                  )}
+                </p>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  {isEl ? (
+                    "Αναβάθμισε τις επιλογές ροφημάτων της επιχείρησής σου με ένα brand που έχει στο επίκεντρο τη συγκέντρωση, την παραγωγικότητα και τη φιλοδοξία."
+                  ) : (
+                    "Upgrade your business's beverage options with a brand that puts focus, productivity and ambition at its core."
+                  )}
+                </p>
+              </div>
+              <p className="mt-auto pt-5 text-[#FF1D8E] text-xs font-bold tracking-wide z-10">
+                Good Taste. Big Ideas. Bigger Ambitions.
+              </p>
+            </div>
+
+            {/* Channel 4 */}
+            <div className="bg-slate-50 border border-slate-200 rounded-3xl p-7 flex flex-col text-left shadow-sm hover:shadow-md transition-all relative overflow-hidden">
+              <div className="space-y-3 z-10">
+                <h3 className="text-xl font-black font-display text-slate-900">
                   {isEl ? "Διανομείς & Χονδρική" : "Distributors & Wholesalers"}
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
                   {isEl ? (
-                    "Εμπλουτίστε το χαρτοφυλάκιο των ποτών σας με αποκλειστική διανομή και εκπτώσεις μεγάλου όγκου σε παλέτες."
+                    "Εμπλούτισε το χαρτοφυλάκιο των προϊόντων σου με ένα premium ελληνικό Focus Drink, ξεχωριστή λειτουργική σύνθεση και διεθνή αισθητική."
                   ) : (
-                    "Expand your FMCG beverage portfolio with exclusive regional distribution rights and full pallet volume discounts."
+                    "Enrich your product portfolio with a premium Greek Focus Drink, a distinctive functional formula and international aesthetics."
+                  )}
+                </p>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  {isEl ? (
+                    "Με ανταγωνιστικές τιμές χονδρικής, ευέλικτες επιλογές παραγγελιών και δυνατότητες συνεργασίας σε μεγάλης κλίμακας διανομή, στόχος μας είναι να αναπτυχθούμε μαζί και να φέρουμε το ELV8 σε περισσότερα σημεία πώλησης."
+                  ) : (
+                    "With competitive wholesale prices, flexible ordering options and large-scale distribution opportunities, our goal is to grow together and bring ELV8 to more points of sale."
                   )}
                 </p>
               </div>
-              <ul className="space-y-2 text-xs font-semibold text-slate-700 z-10">
+              <ul className="space-y-2 text-xs font-semibold text-slate-700 z-10 mt-5">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E] shrink-0" />
                   {isEl ? "Κλιμακωτές Τιμές Παλέτας" : "Full Pallet Tiered Pricing"}
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#FF1D8E] shrink-0" />
                   {isEl ? "Προσωπικός Σύμβουλος Συνεργασίας" : "Dedicated Key Account Rep"}
                 </li>
               </ul>
+              <p className="mt-auto pt-5 text-[#FF1D8E] text-xs font-bold tracking-wide z-10">
+                Big Opportunities. Bigger Ambitions.
+              </p>
             </div>
 
           </div>
