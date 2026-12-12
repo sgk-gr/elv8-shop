@@ -48,6 +48,12 @@ function CreatorCard({ name, role, bio, isEl, image, hoverBorder, roleClass, tag
         </p>
         <p className={`text-slate-600 text-sm max-w-md mx-auto leading-relaxed ${expanded ? "" : "line-clamp-3"}`}>
           {bio}
+          {tagline && (
+            <>
+              <br />
+              <span className="text-[#FF1D8E] font-bold tracking-wide">{tagline}</span>
+            </>
+          )}
         </p>
         <button
           type="button"
@@ -56,11 +62,6 @@ function CreatorCard({ name, role, bio, isEl, image, hoverBorder, roleClass, tag
         >
           {expanded ? (isEl ? "Λιγότερα" : "Less") : (isEl ? "Περισσότερα" : "More")}
         </button>
-        {tagline && (
-          <p className="text-[#FF1D8E] font-bold text-sm tracking-wide pt-1">
-            {tagline}
-          </p>
-        )}
       </div>
     </div>
   );
@@ -527,7 +528,7 @@ export default function AboutClient() {
 
             <CreatorCard
               isEl={isEl}
-              name="Σπύρος Κ"
+              name="Σπύρος"
               hoverBorder="group-hover:border-[#FF1D8E]"
               roleClass="text-[#FF1D8E]"
               role="MSc — Co-Founder, Cardiac Scientist"
