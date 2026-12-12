@@ -124,7 +124,7 @@ export default function PaymentMethodsPage() {
                                 <p><strong>Επωνυμία:</strong> ELV8 Ι.Κ.Ε. (ELV8 P.C.)</p>
                                 <p><strong>ΑΦΜ:</strong> 803354749 (ΔΟΥ Δ' Αθηνών)</p>
                                 <p><strong>Αρ. Γ.Ε.ΜΗ.:</strong> 195202901000 (EUID: ELGEMI.195202901000)</p>
-                                <p><strong>Έδρα:</strong> Καστριώτη Γεωργίου 2-4, Τ.Κ. 11476, Αθήνα</p>
+                                <p><strong>Έδρα:</strong> ΑΛΕΞΑΝΔΡΟΥΠΟΛΕΩΣ 20, Τ.Κ. 11527, Αθήνα</p>
                                 <p><strong>Τηλέφωνο:</strong> +30 6980273388</p>
                                 <p><strong>Email:</strong> info@elv8now.com</p>
                             </div>

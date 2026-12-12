@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
                             <p><strong>{isEl ? "Διακριτικός Τίτλος:" : "Trade Name:"}</strong> ELV8</p>
                             <p><strong>{isEl ? "ΑΦΜ:" : "Tax ID (AFM):"}</strong> 803354749 (ΔΟΥ Δ' Αθηνών)</p>
                             <p><strong>{isEl ? "Αρ. Γ.Ε.ΜΗ.:" : "GEMI No:"}</strong> 195202901000</p>
-                            <p><strong>{isEl ? "Έδρα:" : "Headquarters:"}</strong> Καστριώτη Γεωργίου 2-4, Τ.Κ. 11476, Αθήνα</p>
+                            <p><strong>{isEl ? "Έδρα:" : "Headquarters:"}</strong> ΑΛΕΞΑΝΔΡΟΥΠΟΛΕΩΣ 20, Τ.Κ. 11527, Αθήνα</p>
                             <p><strong>{isEl ? "Τηλέφωνο:" : "Phone:"}</strong> +30 6980273388</p>
                             <p><strong>Email DPO / Privacy:</strong> info@elv8now.com</p>
                             <p><strong>Website:</strong> https://elv8now.com</p>

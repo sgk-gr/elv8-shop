@@ -47,7 +47,7 @@ export default function TermsOfServicePage() {
                             <p><strong>{isEl ? "Δ.Ο.Υ.:" : "Tax Office:"}</strong> Δ' Αθηνών</p>
                             <p><strong>{isEl ? "Αριθμός Γ.Ε.ΜΗ.:" : "GEMI Register No:"}</strong> 195202901000</p>
                             <p><strong>EUID:</strong> ELGEMI.195202901000</p>
-                            <p><strong>{isEl ? "Έδρα / Διεύθυνση:" : "Headquarters:"}</strong> Καστριώτη Γεωργίου 2-4, Τ.Κ. 11476, Αθήνα</p>
+                            <p><strong>{isEl ? "Έδρα / Διεύθυνση:" : "Headquarters:"}</strong> ΑΛΕΞΑΝΔΡΟΥΠΟΛΕΩΣ 20, Τ.Κ. 11527, Αθήνα</p>
                             <p><strong>{isEl ? "Ημ/νία Σύστασης:" : "Incorporation Date:"}</strong> 21/07/2026</p>
                             <p><strong>{isEl ? "Τηλέφωνο:" : "Phone:"}</strong> +30 6980273388</p>
                             <p><strong>Email:</strong> info@elv8now.com</p>
