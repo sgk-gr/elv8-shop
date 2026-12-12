@@ -579,13 +579,13 @@ export default function AboutClient() {
       <section className="py-20 bg-gradient-to-r from-[#FF1D8E] to-[#FDE047] text-white text-center relative overflow-hidden">
         <div className="container max-w-4xl mx-auto px-6 relative z-10 space-y-8">
           <h2 className="text-4xl sm:text-6xl font-black font-display tracking-tight drop-shadow-md text-slate-900">
-            {isEl ? "Έτοιμοι να Ανεβάσετε τη Μέρα σας;" : "Ready to ELV8 Your Day?"}
+            Ready to Elevate Yourself?
           </h2>
           <p className="text-lg sm:text-xl font-bold max-w-2xl mx-auto text-slate-900/90">
             {isEl ? (
-              "Γίνετε μέλος της κοινότητας των αθλητών, επαγγελματιών και δημιουργών που έχουν ήδη ανεβάσει τις επιδόσεις τους με το ELV8."
+              "Μεγάλες ιδέες. Υψηλοί στόχοι. Ακόμη μεγαλύτερες φιλοδοξίες. Γίνε μέρος μιας κοινότητας ανθρώπων που δημιουργούν, εξελίσσονται και στοχεύουν ψηλότερα. Focus. Productivity. Ambition."
             ) : (
-              "Join the athletes, professionals, creators and hustlers who have already elevated their performance with ELV8."
+              "Big ideas. High goals. Even bigger ambitions. Join a community of people who create, evolve and aim higher. Focus. Productivity. Ambition."
             )}
           </p>
           <div>
@@ -593,7 +593,7 @@ export default function AboutClient() {
               href="/products"
               className="bg-black text-white hover:bg-white hover:text-black font-black text-xs sm:text-sm tracking-[0.25em] uppercase px-12 py-5 rounded-full shadow-2xl transition-all duration-300 inline-block"
             >
-              {isEl ? "Αγορά Όλων των Γεύσεων" : "Shop All Flavors"}
+              {isEl ? "Αγορά" : "Shop Now"}
             </Link>
           </div>
         </div>
