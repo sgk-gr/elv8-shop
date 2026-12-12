@@ -438,25 +438,41 @@ export default function AboutClient() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-start justify-center max-w-5xl mx-auto">
             {/* Creator 1 */}
             <div className="flex flex-col items-center text-center space-y-6 group">
-              <div className="relative w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-slate-100 group-hover:border-[#FF1D8E] transition-colors duration-500 shadow-xl bg-slate-100 flex items-center justify-center">
-                <svg viewBox="0 0 100 100" className="w-full h-full text-slate-300" fill="currentColor">
-                  <circle cx="50" cy="38" r="22" />
-                  <ellipse cx="50" cy="90" rx="35" ry="28" />
-                </svg>
+              <div className="relative w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-slate-100 group-hover:border-[#FF1D8E] transition-colors duration-500 shadow-xl bg-slate-100">
+                <Image
+                  src="/dim.png"
+                  alt="Δημήτρης - Συνιδρυτής ELV8"
+                  fill
+                  className="object-cover object-top"
+                  sizes="(max-width: 640px) 192px, 256px"
+                />
               </div>
               <div className="space-y-3">
                 <h3 className="text-2xl font-black font-display text-slate-900">
-                  {isEl ? "Συνιδρυτής" : "Co-Founder"}
+                  Δημήτρης
                 </h3>
                 <p className="text-[#FF1D8E] font-bold text-sm uppercase tracking-widest">
-                  {isEl ? "Όραμα & Στρατηγική" : "Visionary & Strategy"}
+                  {isEl ? "Επιστήμονας Άσκησης & Διαιτολόγος, PhD(c)" : "Exercise Scientist & Dietitian, PhD(c)"}
                 </p>
-                <p className="text-slate-600 text-sm max-w-sm mx-auto leading-relaxed">
+                <div className="text-slate-600 text-sm max-w-md mx-auto leading-relaxed space-y-3">
                   {isEl ? (
-                    "Παθιασμένος με την καθαρή ενέργεια και τη δημιουργία προϊόντων που συνδέονται με τη σύγχρονη γενιά."
+                    <>
+                      <p>Η ιδέα του ELV8 γεννήθηκε μέσα από μια προσωπική ανάγκη. Ανάμεσα στις ατελείωτες ώρες μελέτης και έρευνας για το διδακτορικό μου, τα γυρίσματα του podcast και τις καθημερινές μου προπονήσεις, αναζητούσα κάτι περισσότερο από ένα συμβατικό ενεργειακό ποτό.</p>
+                      <p>Ήθελα συγκέντρωση για να δουλεύω πάνω στις ιδέες μου, σταθερή ενέργεια για να ανταποκρίνομαι στις απαιτήσεις της ημέρας και τη δυνατότητα να αποδίδω στο μέγιστο, τόσο πνευματικά όσο και σωματικά.</p>
+                      <p>Αντί να συνεχίσω να ψάχνω το ιδανικό ρόφημα για την καθημερινότητά μου, αποφάσισα να το δημιουργήσω μαζί με την ομάδα μου.</p>
+                      <p>Έτσι γεννήθηκε το ELV8. Ένα Focus Drink εμπνευσμένο από τις πραγματικές ανάγκες ανθρώπων με απαιτητική καθημερινότητα, μεγάλες ιδέες και ακόμη μεγαλύτερες φιλοδοξίες.</p>
+                    </>
                   ) : (
-                    "Passionate about clean energy and building brands that connect with the modern generation."
+                    <>
+                      <p>The idea for ELV8 was born out of a personal need. Between the endless hours of studying and research for my PhD, podcast recordings and my daily training sessions, I was looking for something more than a conventional energy drink.</p>
+                      <p>I wanted focus to work on my ideas, steady energy to meet the demands of the day and the ability to perform at my best, both mentally and physically.</p>
+                      <p>Instead of continuing to search for the ideal drink for my everyday life, I decided to create it together with my team.</p>
+                      <p>That is how ELV8 was born. A Focus Drink inspired by the real needs of people with demanding everyday lives, big ideas and even bigger ambitions.</p>
+                    </>
                   )}
+                </div>
+                <p className="text-[#FF1D8E] font-bold text-sm tracking-wide pt-1">
+                  I wanted something better. So we created it.
                 </p>
               </div>
             </div>
