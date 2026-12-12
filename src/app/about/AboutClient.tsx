@@ -475,26 +475,35 @@ export default function AboutClient() {
 
             {/* Creator 2 */}
             <div className="flex flex-col items-center text-center space-y-6 group">
-              <div className="relative w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-slate-100 group-hover:border-[#FDE047] transition-colors duration-500 shadow-xl bg-slate-100 flex items-center justify-center">
-                <svg viewBox="0 0 100 100" className="w-full h-full text-slate-300" fill="currentColor">
-                  <circle cx="50" cy="38" r="22" />
-                  <ellipse cx="50" cy="90" rx="35" ry="28" />
-                </svg>
+              <div className="relative w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-slate-100 group-hover:border-[#FDE047] transition-colors duration-500 shadow-xl bg-slate-100">
+                <Image
+                  src="/gian.png"
+                  alt="Γιάννης - Συνιδρυτής ELV8"
+                  fill
+                  className="object-cover object-top"
+                  sizes="(max-width: 640px) 192px, 256px"
+                />
               </div>
               <div className="space-y-3">
                 <h3 className="text-2xl font-black font-display text-slate-900">
-                  {isEl ? "Συνιδρυτής" : "Co-Founder"}
+                  Γιάννης
                 </h3>
                 <p className="text-slate-900 font-bold text-sm uppercase tracking-widest">
-                  {isEl ? "Λειτουργία & Ανάπτυξη" : "Operations & Growth"}
+                  {isEl ? "Content Creator & Συνιδρυτής" : "Content Creator & Co-Founder"}
                 </p>
-                <p className="text-slate-600 text-sm max-w-sm mx-auto leading-relaxed">
+                <div className="text-slate-600 text-sm max-w-md mx-auto leading-relaxed space-y-3">
                   {isEl ? (
-                    "Εστιασμένος στο να φέρει το ELV8 σε αθλητές, επαγγελματίες και δημιουργούς που απαιτούν το καλύτερο από το ενεργειακό τους ποτό."
+                    <>
+                      <p>Είμαι χρόνια content creator, ίσως με έχει πάρει το μάτι σας στο ίντερνετ. Τώρα θα αναρωτιέστε τι ακριβώς προσφέρω στην ομάδα του ELV8. Δεν ξέρω.</p>
+                      <p>Αυτό που ξέρω είναι ότι έψαχνα κάτι να πίνω στα livestreams, δεν υπήρχε κάτι αντίστοιχο, οπότε έπρεπε να το φτιάξουμε από την αρχή.</p>
+                    </>
                   ) : (
-                    "Focused on bringing ELV8 to athletes, professionals and creators who demand more from their energy drink."
+                    <>
+                      <p>I have been a content creator for years — you may have spotted me online. Now you are probably wondering what exactly I bring to the ELV8 team. I don't know.</p>
+                      <p>What I do know is that I was looking for something to drink during my livestreams, nothing like it existed, so we had to build it from scratch.</p>
+                    </>
                   )}
-                </p>
+                </div>
               </div>
             </div>
 
