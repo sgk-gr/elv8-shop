@@ -489,7 +489,7 @@ export default function AboutClient() {
                   Γιάννης
                 </h3>
                 <p className="text-slate-900 font-bold text-sm uppercase tracking-widest">
-                  {isEl ? "Content Creator & Συνιδρυτής" : "Content Creator & Co-Founder"}
+                  {isEl ? "Content Creator" : "Content Creator"}
                 </p>
                 <div className="text-slate-600 text-sm max-w-md mx-auto leading-relaxed space-y-3">
                   {isEl ? (
