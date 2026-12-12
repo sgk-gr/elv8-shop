@@ -457,17 +457,13 @@ export default function AboutClient() {
                 <div className="text-slate-600 text-sm max-w-md mx-auto leading-relaxed space-y-3">
                   {isEl ? (
                     <>
-                      <p>Η ιδέα του ELV8 γεννήθηκε μέσα από μια προσωπική ανάγκη. Ανάμεσα στις ατελείωτες ώρες μελέτης και έρευνας για το διδακτορικό μου, τα γυρίσματα του podcast και τις καθημερινές μου προπονήσεις, αναζητούσα κάτι περισσότερο από ένα συμβατικό ενεργειακό ποτό.</p>
-                      <p>Ήθελα συγκέντρωση για να δουλεύω πάνω στις ιδέες μου, σταθερή ενέργεια για να ανταποκρίνομαι στις απαιτήσεις της ημέρας και τη δυνατότητα να αποδίδω στο μέγιστο, τόσο πνευματικά όσο και σωματικά.</p>
-                      <p>Αντί να συνεχίσω να ψάχνω το ιδανικό ρόφημα για την καθημερινότητά μου, αποφάσισα να το δημιουργήσω μαζί με την ομάδα μου.</p>
-                      <p>Έτσι γεννήθηκε το ELV8. Ένα Focus Drink εμπνευσμένο από τις πραγματικές ανάγκες ανθρώπων με απαιτητική καθημερινότητα, μεγάλες ιδέες και ακόμη μεγαλύτερες φιλοδοξίες.</p>
+                      <p>Η ιδέα του ELV8 γεννήθηκε από μια προσωπική ανάγκη. Ανάμεσα στη μελέτη για το διδακτορικό μου, τα γυρίσματα του podcast και τις καθημερινές προπονήσεις, αναζητούσα κάτι περισσότερο από ένα συμβατικό ενεργειακό ποτό: συγκέντρωση και σταθερή ενέργεια για να αποδίδω στο μέγιστο, πνευματικά και σωματικά.</p>
+                      <p>Έτσι, μαζί με την ομάδα μου, δημιουργήσαμε το ELV8. Ένα Focus Drink εμπνευσμένο από τις πραγματικές ανάγκες ανθρώπων με μεγάλες ιδέες και ακόμη μεγαλύτερες φιλοδοξίες.</p>
                     </>
                   ) : (
                     <>
-                      <p>The idea for ELV8 was born out of a personal need. Between the endless hours of studying and research for my PhD, podcast recordings and my daily training sessions, I was looking for something more than a conventional energy drink.</p>
-                      <p>I wanted focus to work on my ideas, steady energy to meet the demands of the day and the ability to perform at my best, both mentally and physically.</p>
-                      <p>Instead of continuing to search for the ideal drink for my everyday life, I decided to create it together with my team.</p>
-                      <p>That is how ELV8 was born. A Focus Drink inspired by the real needs of people with demanding everyday lives, big ideas and even bigger ambitions.</p>
+                      <p>The idea for ELV8 was born out of a personal need. Between my PhD research, podcast recordings and daily training sessions, I was looking for something more than a conventional energy drink: focus and steady energy to perform at my best, mentally and physically.</p>
+                      <p>So, together with my team, we created ELV8. A Focus Drink inspired by the real needs of people with big ideas and even bigger ambitions.</p>
                     </>
                   )}
                 </div>
