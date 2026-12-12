@@ -49,7 +49,7 @@ function buildWebsite() {
             name: SITE_NAME,
             url: SITE_URL,
             description:
-                "ELV8 Energy Drink - Clean energy, Zero Sugar, 200mg Natural Caffeine & Electrolytes.",
+                "ELV8 Focus Drink - Zero Sugar, 100mg Natural Caffeine, L-Theanine & B-Vitamins.",
             potentialAction: {
                 "@type": "SearchAction",
                 target: {
@@ -124,7 +124,7 @@ function buildProduct(p: ProductSchema) {
                 "@type": "OfferShippingDetails",
                 shippingRate: {
                     "@type": "MonetaryAmount",
-                    value: "4.50",
+                    value: "3.00",
                     currency: "EUR",
                 },
                 shippingDestination: {

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Frequently Asked Questions (FAQ) | ELV8 Energy",
+    title: "Συχνές Ερωτήσεις (FAQ)",
     description:
-        "Answers to frequently asked questions about ELV8 Energy drinks, orders, shipping, payment methods, and returns. Delivery in 2-4 business days, free shipping over €65.",
+        "Answers to frequently asked questions about ELV8 Focus Drink, orders, shipping, payment methods, and returns. Delivery in 2-4 business days, shipping €3 with Box Now and free shipping over €40.",
     openGraph: {
         title: "Frequently Asked Questions | ELV8 Energy",
         description: "Find answers to questions about orders, shipping, and ELV8 products.",

@@ -51,7 +51,7 @@ const translations: Record<Language, Record<string, string>> = {
 
         // Products Catalog
         "catalog.title": "Οι Γεύσεις & τα Πακέτα μας",
-        "catalog.desc": "Ανακαλύψτε την πλήρη συλλογή των καθαρών ενεργειακών ποτών ELV8. Χωρίς Ζάχαρη, 200mg Φυσική Καφεΐνη, Ηλεκτρολύτες & Πραγματικές Γεύσεις Φρούτων.",
+        "catalog.desc": "Ανακαλύψτε την πλήρη συλλογή των Focus Drinks ELV8. Χωρίς Ζάχαρη, 100mg Φυσική Καφεΐνη, L-θεανίνη, Χολίνη & Πραγματικές Γεύσεις Φρούτων.",
         "catalog.filters": "Φίλτρα",
         "catalog.sort_by": "Ταξινόμηση",
         "catalog.sort.newest": "Νεότερα",
@@ -159,11 +159,11 @@ const translations: Record<Language, Record<string, string>> = {
         // FAQ
         "faq.title": "Συχνές Ερωτήσεις (FAQ)",
         "faq.q1": "Τι είναι το ELV8;",
-        "faq.a1": "Το ELV8 είναι ένα premium ενεργειακό ποτό επόμενης γενιάς με 200mg φυσική καφεΐνη, ηλεκτρολύτες και συστατικά για πνευματική διαύγεια, χωρίς καθόλου ζάχαρη.",
+        "faq.a1": "Το ELV8 είναι ένα premium Focus Drink με 100mg φυσική καφεΐνη, 180mg L-θεανίνη, χολίνη, Panax Ginseng, βιταμίνες B6 & B12 και 95% έγχυμα πράσινου τσαγιού, χωρίς καθόλου ζάχαρη.",
         "faq.q2": "Πόση καφεΐνη περιέχει;",
-        "faq.a2": "Κάθε κουτάκι 250ml περιέχει 200mg φυσικής καφεΐνης, που ισοδυναμεί με περίπου 2 δόσεις espresso.",
+        "faq.a2": "Κάθε κουτάκι 330ml περιέχει 100mg φυσικής καφεΐνης.",
         "faq.q3": "Έχει ζάχαρη ή crash μετά;",
-        "faq.a3": "Όχι, το ELV8 έχει 0% ζάχαρη και περιέχει L-Theanine που αποτρέπει το νευρικό crash, προσφέροντας καθαρή ενσης ενέργεια.",
+        "faq.a3": "Όχι, το ELV8 έχει 0% ζάχαρη και περιέχει L-θεανίνη που συμβάλλει στην ομαλή ενέργεια χωρίς νευρικό crash.",
 
         // Common UI
         "ui.cookie.title": "Ρυθμίσεις Cookies",
@@ -208,7 +208,7 @@ const translations: Record<Language, Record<string, string>> = {
 
         // Products Catalog
         "catalog.title": "Our Flavors & Packs",
-        "catalog.desc": "Explore our full collection of clean energy drinks. Zero Sugar, 200mg Natural Caffeine, Electrolytes & Real Fruit Flavors.",
+        "catalog.desc": "Explore our full collection of ELV8 Focus Drinks. Zero Sugar, 100mg Natural Caffeine, L-Theanine, Choline & Real Fruit Flavors.",
         "catalog.filters": "Filters",
         "catalog.sort_by": "Sort By",
         "catalog.sort.newest": "Newest",
@@ -316,9 +316,9 @@ const translations: Record<Language, Record<string, string>> = {
         // FAQ
         "faq.title": "Frequently Asked Questions (FAQ)",
         "faq.q1": "What is ELV8?",
-        "faq.a1": "ELV8 is a premium, next-generation energy drink with 200mg natural caffeine, electrolytes, and nootropics, with zero sugar.",
+        "faq.a1": "ELV8 is a premium Focus Drink with 100mg natural caffeine, 180mg L-theanine, choline, Panax Ginseng, vitamins B6 & B12 and 95% green tea infusion, with zero sugar.",
         "faq.q2": "How much caffeine does it contain?",
-        "faq.a2": "Each 250ml can contains 200mg of natural caffeine, equivalent to about 2 shots of espresso.",
+        "faq.a2": "Each 330ml can contains 100mg of natural caffeine.",
         "faq.q3": "Does it have sugar or a crash effect?",
         "faq.a3": "No, ELV8 has 0% sugar and includes L-Theanine which prevents jittery crash, providing clean, smooth energy.",
 

@@ -21,7 +21,7 @@ export default function FAQPage() {
                 },
                 {
                     q: isEl ? "Πόσο κοστίζουν τα μεταφορικά;" : "How much is shipping?",
-                    a: isEl ? "Τα μεταφορικά έξοδα είναι 4,50€ για παραγγελίες κάτω των 65€. Για παραγγελίες άνω των 65€, τα μεταφορικά είναι ΔΩΡΕΑΝ σε όλη την Ελλάδα! Κόστος αντικαταβολής 2€." : "Shipping costs are €4.50 for orders under €65. For orders over €65, shipping is FREE all over Greece! Cash on delivery cost is €2."
+                    a: isEl ? "Τα μεταφορικά έξοδα είναι 3€ με Box Now. Για παραγγελίες από 40€ και άνω, τα μεταφορικά είναι ΔΩΡΕΑΝ σε όλη την Ελλάδα! Δεν υποστηρίζεται αντικαταβολή — η πληρωμή γίνεται ηλεκτρονικά με κάρτα." : "Shipping costs are €3 with Box Now. For orders of €40 and above, shipping is FREE all over Greece! Cash on delivery is not available — payment is made online by card."
                 },
                 {
                     q: isEl ? "Πόσος χρόνος χρειάζεται για την παράδοση;" : "How long does delivery take?",
@@ -42,7 +42,7 @@ export default function FAQPage() {
             questions: [
                 {
                     q: isEl ? "Ποιες μεθόδους πληρωμής δέχεστε;" : "What payment methods do you accept?",
-                    a: isEl ? "Οι πληρωμές στο κατάστημά μας πραγματοποιούνται αποκλειστικά ηλεκτρονικά μέσω Πιστωτικής / Χρεωστικής Κάρτας (Visa, Mastercard, Maestro) με πλήρη ασφάλεια μέσω Nexi XPay." : "Payments in our store are processed exclusively online via Credit / Debit Card (Visa, Mastercard, Maestro) with full security through Nexi XPay."
+                    a: isEl ? "Οι πληρωμές στο κατάστημά μας πραγματοποιούνται αποκλειστικά ηλεκτρονικά μέσω Πιστωτικής / Χρεωστικής Κάρτας (Visa, Mastercard, Maestro) με πλήρη ασφάλεια μέσω Nexi XPay. Δεν υποστηρίζεται αντικαταβολή." : "Payments in our store are processed exclusively online via Credit / Debit Card (Visa, Mastercard, Maestro) with full security through Nexi XPay. Cash on delivery is not available."
                 },
                 {
                     q: isEl ? "Είναι ασφαλείς οι πληρωμές;" : "Are payments secure?",
@@ -58,12 +58,12 @@ export default function FAQPage() {
             category: isEl ? "Προϊόντα ELV8" : "ELV8 Products",
             questions: [
                 {
-                    q: isEl ? "Τι κάνει το ELV8 Energy διαφορετικό;" : "What makes ELV8 Energy different?",
-                    a: isEl ? "Το ELV8 Energy Drink είναι φτιαγμένο με φυσικά συστατικά, 200mg καφεΐνης φυσικής προέλευσης, ηλεκτρολύτες και μηδενική ζάχαρη. Η ιδανική επιλογή για αθλητές, επαγγελματίες και όλους όσους αναζητούν φυσική ενέργεια χωρίς συμβιβασμούς." : "ELV8 Energy Drink is made with natural ingredients, 200mg of natural caffeine, electrolytes, and zero sugar. The ideal choice for athletes, professionals, and anyone seeking natural energy without compromise."
+                    q: isEl ? "Τι κάνει το ELV8 Focus Drink διαφορετικό;" : "What makes ELV8 Focus Drink different?",
+                    a: isEl ? "Το ELV8 Focus Drink είναι φτιαγμένο με προσεκτικά επιλεγμένα λειτουργικά συστατικά: 100mg φυσική καφεΐνη, 180mg L-θεανίνη, χολίνη, Panax Ginseng, βιταμίνες B6 & B12 και 95% έγχυμα πράσινου τσαγιού. Zero Sugar, χωρίς περιττές θερμίδες." : "ELV8 Focus Drink is made with carefully selected functional ingredients: 100mg natural caffeine, 180mg L-Theanine, choline, Panax Ginseng, vitamins B6 & B12 and 95% green tea infusion. Zero Sugar, with no unnecessary calories."
                 },
                 {
                     q: isEl ? "Περιέχει ζάχαρη;" : "Does it contain sugar?",
-                    a: isEl ? "Όχι! Το ELV8 Energy είναι Zero Sugar – χωρίς ζάχαρη και χωρίς περιττές θερμίδες. Γλυκαίνεται με φυσικά γλυκαντικά." : "No! ELV8 Energy is Zero Sugar – no sugar and no unnecessary calories. It is sweetened with natural sweeteners."
+                    a: isEl ? "Όχι! Το ELV8 Focus Drink είναι Zero Sugar – χωρίς ζάχαρη και χωρίς περιττές θερμίδες. Γλυκαίνεται με φυσικά γλυκαντικά." : "No! ELV8 Focus Drink is Zero Sugar – no sugar and no unnecessary calories. It is sweetened with natural sweeteners."
                 },
                 {
                     q: isEl ? "Ποιοι πρέπει να αποφεύγουν τα ενεργειακά ποτά;" : "Who should avoid energy drinks?",
@@ -75,7 +75,7 @@ export default function FAQPage() {
                 },
                 {
                     q: isEl ? "Διαθέτετε διαφορετικές γεύσεις;" : "Do you have different flavors?",
-                    a: isEl ? "Ναι! Το ELV8 Energy διατίθεται σε πολλές γεύσεις. Ελέγξτε τη σελίδα των προϊόντων για τη διαθέσιμη γκάμα γεύσεων." : "Yes! ELV8 Energy is available in multiple flavors. Check the products page for the available range."
+                    a: isEl ? "Ναι! Το ELV8 Focus Drink διατίθεται σε πολλές γεύσεις. Ελέγξτε τη σελίδα των προϊόντων για τη διαθέσιμη γκάμα γεύσεων." : "Yes! ELV8 Focus Drink is available in multiple flavors. Check the products page for the available range."
                 }
             ]
         },

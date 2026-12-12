@@ -62,7 +62,7 @@ export default function ComingSoonGuard({ children }: { children: React.ReactNod
 
         <p className="text-slate-600 text-lg sm:text-xl max-w-2xl leading-relaxed font-medium">
           Το επίσημο ηλεκτρονικό κατάστημα της <strong className="text-slate-900 font-bold">ELV8 Energy Drink</strong> ετοιμάζεται. 
-          0% Ζάχαρη, 200mg Φυσική Καφεΐνη, Ηλεκτρολύτες & Βιταμίνες για μέγιστη απόδοση.
+          0% Ζάχαρη, 100mg Φυσική Καφεΐνη, L-θεανίνη & Βιταμίνες για μέγιστη απόδοση.
         </p>
       </main>
 
