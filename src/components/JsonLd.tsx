@@ -124,7 +124,7 @@ function buildProduct(p: ProductSchema) {
                 "@type": "OfferShippingDetails",
                 shippingRate: {
                     "@type": "MonetaryAmount",
-                    value: "3.00",
+                    value: "2.00",
                     currency: "EUR",
                 },
                 shippingDestination: {

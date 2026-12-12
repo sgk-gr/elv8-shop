@@ -21,7 +21,7 @@ export default function FAQPage() {
                 },
                 {
                     q: isEl ? "Πόσο κοστίζουν τα μεταφορικά;" : "How much is shipping?",
-                    a: isEl ? "Τα μεταφορικά έξοδα είναι 3€ με Box Now. Για παραγγελίες από 40€ και άνω, τα μεταφορικά είναι ΔΩΡΕΑΝ σε όλη την Ελλάδα! Δεν υποστηρίζεται αντικαταβολή — η πληρωμή γίνεται ηλεκτρονικά με κάρτα." : "Shipping costs are €3 with Box Now. For orders of €40 and above, shipping is FREE all over Greece! Cash on delivery is not available — payment is made online by card."
+                    a: isEl ? "Τα μεταφορικά έξοδα είναι 2€ με Box Now. Για παραγγελίες από 40€ και άνω, τα μεταφορικά είναι ΔΩΡΕΑΝ σε όλη την Ελλάδα! Δεν υποστηρίζεται αντικαταβολή — η πληρωμή γίνεται ηλεκτρονικά με κάρτα." : "Shipping costs are €2 with Box Now. For orders of €40 and above, shipping is FREE all over Greece! Cash on delivery is not available — payment is made online by card."
                 },
                 {
                     q: isEl ? "Πόσος χρόνος χρειάζεται για την παράδοση;" : "How long does delivery take?",
