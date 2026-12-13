@@ -546,7 +546,7 @@ export default function AboutClient() {
               image="/spi.jpg"
               hoverBorder="group-hover:border-[#FF1D8E]"
               roleClass="text-[#FF1D8E]"
-              role="MSc — Co-Founder, Cardiac Scientist"
+              role="MSc — Cardiac Scientist"
               bio={
                 isEl
                   ? "Από το 2018 εργάζομαι ως Cardiac Scientist στο NHS της Αγγλίας (εγγεγραμμένος στο HCPC, πιστοποιημένος από το BHRS) και ασχολούμαι με τους αγώνες αυτοκινήτων. Μέσα από απαιτητικές βάρδιες και πίστες, έψαχνα καθαρή ενέργεια και focus χωρίς ζάχαρη ή «κρασαρίσματα». Έτσι γεννήθηκε το ELV8."
