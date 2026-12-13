@@ -257,7 +257,7 @@ export default function HomeClient({
             
             {/* Left: Vertical ELV8 Clean Can */}
             <div className="w-full lg:w-5/12 flex justify-center lg:justify-center items-center lg:-ml-4 xl:-ml-10 z-20">
-              <div className="relative w-[240px] sm:w-[300px] md:w-[340px] lg:w-[380px] xl:w-[420px] h-[44vh] sm:h-[52vh] md:h-[56vh] lg:h-[62vh] drop-shadow-[0_25px_35px_rgba(0,0,0,0.2)]">
+              <div className="relative w-[240px] sm:w-[300px] md:w-[340px] lg:w-[380px] xl:w-[420px] h-[44vh] sm:h-[52vh] md:h-[56vh] lg:h-[62vh] lg:-translate-x-14 xl:-translate-x-24 drop-shadow-[0_25px_35px_rgba(0,0,0,0.2)]">
                 <Image
                   src="/ELV8%20Strawberry%20Lemon%20%CF%83%CE%B5%20%CE%B4%CE%B9%CE%B1%CF%86%CE%B1%CE%BD%CE%AD%CF%82%20%CF%86%CF%8C%CE%BD%CF%84%CE%BF.png"
                   alt="ELV8 Strawberry Lemon Energy Can"
