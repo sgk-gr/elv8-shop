@@ -73,14 +73,14 @@ export default function Header() {
         {/* Free Shipping Top Bar */}
         <div
           onClick={() => totalItems > 0 && setIsCartOpen(true)}
-          className={`w-full bg-slate-900 text-white text-[11px] sm:text-xs font-semibold py-1.5 px-4 text-center relative overflow-hidden ${
+          className={`w-full bg-slate-900 text-white text-xs sm:text-sm font-semibold py-2 px-4 text-center relative overflow-hidden ${
             totalItems > 0 ? "cursor-pointer hover:bg-slate-800 transition-colors" : ""
           }`}
         >
           <div className="container mx-auto flex items-center justify-center gap-2 relative z-10">
             {totalItems === 0 ? (
               <>
-                <Truck className="w-3.5 h-3.5 text-[#FF1D8E] shrink-0" />
+                <Truck className="w-4 h-4 text-[#FF1D8E] shrink-0" />
                 <span>
                   {language === "el"
                     ? `Δωρεάν μεταφορικά για παραγγελίες άνω των €${FREE_SHIPPING_THRESHOLD}`
@@ -89,7 +89,7 @@ export default function Header() {
               </>
             ) : remainingForFreeShipping === 0 ? (
               <>
-                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
                 <span className="text-emerald-300 font-bold">
                   {language === "el"
                     ? "Κερδίσατε δωρεάν μεταφορικά!"
@@ -98,7 +98,7 @@ export default function Header() {
               </>
             ) : (
               <>
-                <Truck className="w-3.5 h-3.5 text-[#FF1D8E] shrink-0" />
+                <Truck className="w-4 h-4 text-[#FF1D8E] shrink-0" />
                 <span>
                   {language === "el" ? (
                     <>
@@ -141,9 +141,9 @@ export default function Header() {
               <Image
                 src="/logo2.png"
                 alt="ELV8 Logo"
-                width={60}
-                height={60}
-                className="w-12 md:w-14 h-12 md:h-14 object-contain drop-shadow-md"
+                width={96}
+                height={79}
+                className="h-14 md:h-16 w-auto object-contain drop-shadow-md transition-transform group-hover:scale-105"
                 priority
               />
             </Link>
