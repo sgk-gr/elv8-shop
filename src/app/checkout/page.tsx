@@ -7,13 +7,18 @@ import { useRouter } from "next/navigation";
 import { useCart } from "@/context/CartContext";
 import { useAuth } from "@/context/AuthContext";
 import { Button } from "@/components/ui/button";
-import { Minus, Plus, X, ArrowRight, ChevronLeft } from "lucide-react";
+import { Minus, Plus, X, ArrowRight, ChevronLeft, CheckCircle2 } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { getProducts } from "@/lib/woocommerce";
 import { WooProduct } from "@/types/product";
 import ProductCard from "@/components/ProductCard";
 import { Carousel, CarouselContent, CarouselItem } from "@/components/ui/carousel";
 import { useTranslation } from "@/context/LanguageContext";
+import {
+    FREE_SHIPPING_THRESHOLD,
+    getRemainingForFreeShipping,
+    getShippingCost,
+} from "@/lib/shipping";
 
 const WC_STORE_URL = "https://store.elv8now.com";
 
@@ -23,6 +28,11 @@ export default function CheckoutPage() {
     const router = useRouter();
     const { t, language } = useTranslation();
     const isEl = language === "el";
+
+    const shippingCost = getShippingCost(totalPrice);
+    const grandTotal = totalPrice + shippingCost;
+    const remainingForFreeShipping = getRemainingForFreeShipping(totalPrice);
+    const freeShippingProgress = Math.min(100, (totalPrice / FREE_SHIPPING_THRESHOLD) * 100);
 
     const { data: relatedProducts } = useQuery<WooProduct[]>({
         queryKey: ["related-products", "checkout"],
@@ -221,14 +231,44 @@ export default function CheckoutPage() {
                             })}
                         </div>
 
-                        <div className="border-t border-border pt-3 sm:pt-4 mb-5 sm:mb-6">
+                        <div className="border-t border-border pt-3 sm:pt-4 mb-5 sm:mb-6 space-y-2.5">
                             <div className="flex justify-between items-center">
                                 <span className="font-body text-xs sm:text-sm uppercase tracking-widest">{t("cart.subtotal")}</span>
                                 <span className="font-display text-xl sm:text-2xl">€{totalPrice.toFixed(2)}</span>
                             </div>
-                            <p className="font-body text-[10px] sm:text-xs text-muted-foreground mt-1 sm:mt-1.5">
-                                {isEl ? "Τα μεταφορικά υπολογίζονται στο ταμείο" : "Shipping calculated at checkout"}
-                            </p>
+                            <div className="flex justify-between items-center font-body text-xs sm:text-sm">
+                                <span className="text-muted-foreground">{isEl ? "Μεταφορικά (Box Now)" : "Shipping (Box Now)"}</span>
+                                <span className={`font-medium ${shippingCost === 0 ? "text-[#FF1D8E] font-bold" : ""}`}>
+                                    {shippingCost === 0 ? (isEl ? "Δωρεάν" : "Free") : `€${shippingCost.toFixed(2)}`}
+                                </span>
+                            </div>
+                            <div className="flex justify-between items-center border-t border-border pt-2.5">
+                                <span className="font-body text-xs sm:text-sm font-bold uppercase tracking-widest">{isEl ? "Σύνολο" : "Total"}</span>
+                                <span className="font-display text-xl sm:text-2xl">€{grandTotal.toFixed(2)}</span>
+                            </div>
+
+                            {remainingForFreeShipping > 0 ? (
+                                <div className="rounded-xl bg-white/70 border border-slate-200 px-3 py-2.5 space-y-1.5">
+                                    <p className="font-body text-[11px] sm:text-xs font-semibold text-slate-700 leading-snug">
+                                        {isEl ? (
+                                            <>Λίγο ακόμα! Προσθέστε <span className="text-[#FF1D8E] font-bold">€{remainingForFreeShipping.toFixed(2)}</span> για δωρεάν μεταφορικά.</>
+                                        ) : (
+                                            <>Almost there! Add <span className="text-[#FF1D8E] font-bold">€{remainingForFreeShipping.toFixed(2)}</span> more for free shipping.</>
+                                        )}
+                                    </p>
+                                    <div className="h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
+                                        <div
+                                            className="h-full rounded-full bg-[#FF1D8E] transition-all duration-500"
+                                            style={{ width: `${freeShippingProgress}%` }}
+                                        />
+                                    </div>
+                                </div>
+                            ) : (
+                                <p className="flex items-center gap-1.5 font-body text-[11px] sm:text-xs font-bold text-[#FF1D8E]">
+                                    <CheckCircle2 className="w-3.5 h-3.5" />
+                                    {isEl ? "Κερδίσατε δωρεάν μεταφορικά!" : "You've unlocked free shipping!"}
+                                </p>
+                            )}
                         </div>
 
                         <Button

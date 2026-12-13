@@ -2,10 +2,11 @@
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
 
-import { Minus, Plus, X, ShoppingBag } from "lucide-react";
+import { Minus, Plus, X, ShoppingBag, CheckCircle2 } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { useRouter, usePathname } from "next/navigation";
 import { useTranslation } from "@/context/LanguageContext";
+import { FREE_SHIPPING_THRESHOLD, getRemainingForFreeShipping } from "@/lib/shipping";
 
 export default function CartDrawer() {
   const { items, isCartOpen, setIsCartOpen, removeItem, updateQuantity, totalPrice } = useCart();
@@ -17,6 +18,9 @@ export default function CartDrawer() {
     setIsCartOpen(false);
     router.push(`/product/${productId}/?backUrl=${encodeURIComponent(pathname)}`);
   };
+
+  const remainingForFreeShipping = getRemainingForFreeShipping(totalPrice);
+  const freeShippingProgress = Math.min(100, (totalPrice / FREE_SHIPPING_THRESHOLD) * 100);
 
   return (
     <Sheet open={isCartOpen} onOpenChange={setIsCartOpen}>
@@ -115,13 +119,38 @@ export default function CartDrawer() {
 
         {items.length > 0 && (
           <div className="p-6 md:p-8 bg-slate-200 border-t space-y-4">
+            <div className={`rounded-2xl border px-4 py-3 space-y-2 ${remainingForFreeShipping === 0 ? "bg-[#FF1D8E]/10 border-[#FF1D8E]/30" : "bg-white/70 border-slate-300/60"}`}>
+              {remainingForFreeShipping === 0 ? (
+                <p className="flex items-center gap-2 text-xs font-bold text-[#FF1D8E]">
+                  <CheckCircle2 className="w-4 h-4 shrink-0" />
+                  {language === "el" ? "Κερδίσατε δωρεάν μεταφορικά!" : "You've unlocked free shipping!"}
+                </p>
+              ) : (
+                <>
+                  <p className="text-xs font-semibold text-slate-700 leading-snug">
+                    {language === "el" ? (
+                      <>Λίγο ακόμα! Προσθέστε <span className="text-[#FF1D8E] font-bold">€{remainingForFreeShipping.toFixed(2)}</span> για δωρεάν μεταφορικά.</>
+                    ) : (
+                      <>Almost there! Add <span className="text-[#FF1D8E] font-bold">€{remainingForFreeShipping.toFixed(2)}</span> more for free shipping.</>
+                    )}
+                  </p>
+                  <div className="h-1.5 w-full rounded-full bg-slate-300/70 overflow-hidden">
+                    <div
+                      className="h-full rounded-full bg-[#FF1D8E] transition-all duration-500"
+                      style={{ width: `${freeShippingProgress}%` }}
+                    />
+                  </div>
+                </>
+              )}
+            </div>
+
             <div className="flex justify-between items-end">
               <div className="space-y-1">
                 <span className="text-muted-foreground text-xs font-bold uppercase tracking-widest">{t("cart.subtotal")}</span>
                 <p className="text-muted-foreground text-[10px]">
                   {language === "el" 
-                    ? "Φόροι και μεταφορικά υπολογίζονται στο checkout" 
-                    : "Taxes and shipping calculated at checkout"}
+                    ? "Μεταφορικά Box Now €2 · Δωρεάν από €40" 
+                    : "Box Now shipping €2 · Free over €40"}
                 </p>
               </div>
               <span className="font-display text-3xl font-bold">€{totalPrice.toFixed(2)}</span>
