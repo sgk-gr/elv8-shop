@@ -93,14 +93,10 @@ export default function AccountPage() {
                     </div>
 
                     <nav className="bg-white rounded-[2rem] shadow-soft border border-slate-100 overflow-hidden">
-                        <div className="p-2 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-1">
+                        <div className="p-2 grid grid-cols-2 lg:grid-cols-1 gap-1">
                             {[
                                 { id: "dashboard", label: "Dashboard", icon: UserIcon },
                                 { id: "orders", label: isEl ? "Παραγγελίες" : "Orders", icon: Package },
-                                { id: "addresses", label: isEl ? "Διευθύνσεις" : "Addresses", icon: MapPin },
-                                { id: "payments", label: isEl ? "Πληρωμές" : "Payments", icon: CreditCard },
-                                { id: "notifications", label: isEl ? "Ειδοποιήσεις" : "Notifications", icon: Bell },
-                                { id: "settings", label: isEl ? "Ρυθμίσεις" : "Settings", icon: Settings },
                             ].map((item) => (
                                 <button
                                     key={item.id}
