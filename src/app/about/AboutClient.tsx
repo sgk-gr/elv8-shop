@@ -543,6 +543,7 @@ export default function AboutClient() {
             <CreatorCard
               isEl={isEl}
               name="Σπύρος"
+              image="/spi.jpg"
               hoverBorder="group-hover:border-[#FF1D8E]"
               roleClass="text-[#FF1D8E]"
               role="MSc — Co-Founder, Cardiac Scientist"
