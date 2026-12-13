@@ -15,3 +15,6 @@ ELV8 is a premium next-generation energy drink formulated with natural caffeine,
 - [WooCommerce API](https://store.elv8now.com/wp-json/wc/v3) - For product retrieval and order processing.
 - [Store Locator Endpoint](https://store.elv8now.com/wp-json/elv8/v1/stores) - Retrieves list of retail stores.
 - [Wholesale Submission](https://store.elv8now.com/wp-json/elv8/v1/wholesale-submit) - Endpoint for B2B applications.
+
+## Credits & Development
+- Designed and developed by [SGK Digital (sgk.gr)](https://sgk.gr) — Software Development & Headless E-Commerce Solutions.
