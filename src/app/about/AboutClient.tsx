@@ -528,19 +528,6 @@ export default function AboutClient() {
 
             <CreatorCard
               isEl={isEl}
-              name="Σπύρος"
-              hoverBorder="group-hover:border-[#FF1D8E]"
-              roleClass="text-[#FF1D8E]"
-              role="MSc — Co-Founder, Cardiac Scientist"
-              bio={
-                isEl
-                  ? "Από το 2018 εργάζομαι ως Cardiac Scientist στο NHS της Αγγλίας (εγγεγραμμένος στο HCPC, πιστοποιημένος από το BHRS) και ασχολούμαι με τους αγώνες αυτοκινήτων. Μέσα από απαιτητικές βάρδιες και πίστες, έψαχνα καθαρή ενέργεια και focus χωρίς ζάχαρη ή «κρασαρίσματα». Έτσι γεννήθηκε το ELV8."
-                  : "Since 2018 I have been working as a Cardiac Scientist at the NHS in England (registered with the HCPC, certified by the BHRS), and I am also involved in motorsport. Through demanding shifts and race tracks, I was looking for clean energy and focus without sugar or crashes. That is how ELV8 was born."
-              }
-            />
-
-            <CreatorCard
-              isEl={isEl}
               name="Ανδρέας"
               image="/an.JPG"
               hoverBorder="group-hover:border-[#FDE047]"
@@ -549,7 +536,20 @@ export default function AboutClient() {
               bio={
                 isEl
                   ? "Είμαι κωμικός και η δουλειά μου είναι να γράφω αστεία και να προσπαθώ να θυμάμαι να τα λέω στη σκηνή. Τι σχέση έχω με το ELV8; Ήθελα ένα νόστιμο, healthy drink που να με βοηθάει να συγκεντρώνομαι και να δουλεύω, χωρίς να αισθάνομαι ότι πίνω κάτι που θα έπρεπε να καταναλώνεται υπό ιατρική παρακολούθηση. Δεν το βρίσκαμε, οπότε το φτιάξαμε."
-                  : "I am a comedian and my job is to write jokes and try to remember to tell them on stage. What do I have to do with ELV8? I wanted a tasty, healthy drink that helps me focus and work, without feeling like I am drinking something that should be consumed under medical supervision. We could not find it, so we made it."
+                  : "I am a comedian and my job is to write jokes and try to remember to tell them on stage. What I have to do with ELV8? I wanted a tasty, healthy drink that helps me focus and work, without feeling like I am drinking something that should be consumed under medical supervision. We could not find it, so we made it."
+              }
+            />
+
+            <CreatorCard
+              isEl={isEl}
+              name="Σπύρος"
+              hoverBorder="group-hover:border-[#FF1D8E]"
+              roleClass="text-[#FF1D8E]"
+              role="MSc — Co-Founder, Cardiac Scientist"
+              bio={
+                isEl
+                  ? "Από το 2018 εργάζομαι ως Cardiac Scientist στο NHS της Αγγλίας (εγγεγραμμένος στο HCPC, πιστοποιημένος από το BHRS) και ασχολούμαι με τους αγώνες αυτοκινήτων. Μέσα από απαιτητικές βάρδιες και πίστες, έψαχνα καθαρή ενέργεια και focus χωρίς ζάχαρη ή «κρασαρίσματα». Έτσι γεννήθηκε το ELV8."
+                  : "Since 2018 I have been working as a Cardiac Scientist at the NHS in England (registered with the HCPC, certified by the BHRS), and I am also involved in motorsport. Through demanding shifts and race tracks, I was looking for clean energy and focus without sugar or crashes. That is how ELV8 was born."
               }
             />
           </div>

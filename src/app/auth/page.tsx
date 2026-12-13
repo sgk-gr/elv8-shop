@@ -197,9 +197,14 @@ export default function AuthPage() {
                                 <div className="flex items-center justify-between">
                                     <Label htmlFor="password">{t("auth.password")}</Label>
                                     {isLogin && (
-                                        <Link href="#" className="text-xs text-muted-foreground hover:text-primary transition-colors font-semibold">
+                                        <a
+                                            href="https://store.elv8now.com/my-account/lost-password/"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="text-xs text-muted-foreground hover:text-primary transition-colors font-semibold"
+                                        >
                                             {isEl ? "Ξεχάσατε τον κωδικό;" : "Forgot password?"}
-                                        </Link>
+                                        </a>
                                     )}
                                 </div>
                                 <div className="relative">
