@@ -11,10 +11,5 @@ ELV8 is a premium next-generation energy drink formulated with natural caffeine,
 - [Payment Methods](https://elv8now.com/payment-methods) - Information about accepted payment options (Credit/Debit Card).
 - [GEMI Public Disclosures](https://elv8now.com/gemi) - Official GEMI registry disclosures (AR. GEMI 195202901000, AFM 803354749), publications and PDF files.
 
-## API & Integrations
-- [WooCommerce API](https://store.elv8now.com/wp-json/wc/v3) - For product retrieval and order processing.
-- [Store Locator Endpoint](https://store.elv8now.com/wp-json/elv8/v1/stores) - Retrieves list of retail stores.
-- [Wholesale Submission](https://store.elv8now.com/wp-json/elv8/v1/wholesale-submit) - Endpoint for B2B applications.
-
 ## Credits & Development
-- Designed and developed by [SGK Digital (sgk.gr)](https://sgk.gr) — Software Development & Headless E-Commerce Solutions.
+- Designed and developed by [SGK DIGITAL (sgk.gr)](https://sgk.gr) — Software Development & Headless E-Commerce Solutions.

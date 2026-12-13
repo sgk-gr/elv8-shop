@@ -59,7 +59,7 @@ export const metadata: Metadata = {
         "αγορα ενεργειακων ποτων"
     ],
     authors: [{ name: "ELV8 Energy", url: "https://elv8now.com" }],
-    creator: "SGK Software Development",
+    creator: "SGK DIGITAL",
     publisher: "ELV8 Energy",
     robots: {
         index: true,
