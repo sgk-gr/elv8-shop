@@ -359,9 +359,6 @@ export default function ProductDetailClient({ id }: { id: string }) {
                                 <div className={`w-2 h-2 rounded-full ${stockStatus === 'instock' ? 'bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.5)]' : 'bg-rose-500'}`} />
                                 <span className={`font-body text-xs font-bold ${stockStatus === 'instock' ? 'text-emerald-600' : 'text-rose-600'}`}>
                                     {stockStatus === 'instock' ? (isEl ? 'Σε Απόθεμα' : 'In Stock') : (isEl ? 'Εξαντλήθηκε' : 'Out of Stock')}
-                                    {stockStatus === 'instock' && stockQuantity !== null && stockQuantity > 0 && (
-                                        <span className="ml-1.5 opacity-70">({stockQuantity} {isEl ? 'διαθέσιμα' : 'available'})</span>
-                                    )}
                                 </span>
                             </div>
                         </div>
