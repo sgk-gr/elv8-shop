@@ -4,11 +4,12 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ShoppingBag, User, Heart, Menu, X, ArrowRight } from "lucide-react";
+import { ShoppingBag, User, Heart, Menu, X, ArrowRight, Truck, CheckCircle2 } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { useFavorites } from "@/context/FavoritesContext";
 
 import { useTranslation } from "@/context/LanguageContext";
+import { FREE_SHIPPING_THRESHOLD, getRemainingForFreeShipping } from "@/lib/shipping";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -24,9 +25,11 @@ export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [currentHash, setCurrentHash] = useState("");
   const [mounted, setMounted] = useState(false);
-  const { totalItems, setIsCartOpen } = useCart();
+  const { totalItems, totalPrice, setIsCartOpen } = useCart();
   const { favorites } = useFavorites();
   const pathname = usePathname();
+  const remainingForFreeShipping = getRemainingForFreeShipping(totalPrice);
+  const freeShippingProgress = Math.min(100, (totalPrice / FREE_SHIPPING_THRESHOLD) * 100);
 
   useEffect(() => {
     setMounted(true);
@@ -61,13 +64,66 @@ export default function Header() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 py-3.5 px-4 md:px-8 transition-all duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isHomePage && !isScrolled
             ? "bg-transparent border-b border-transparent"
             : "bg-white/90 backdrop-blur-md border-b border-slate-200/60 shadow-sm"
         }`}
       >
-        <div className="container mx-auto flex items-center justify-between">
+        {/* Free Shipping Top Bar */}
+        <div
+          onClick={() => totalItems > 0 && setIsCartOpen(true)}
+          className={`w-full bg-slate-900 text-white text-[11px] sm:text-xs font-semibold py-1.5 px-4 text-center relative overflow-hidden ${
+            totalItems > 0 ? "cursor-pointer hover:bg-slate-800 transition-colors" : ""
+          }`}
+        >
+          <div className="container mx-auto flex items-center justify-center gap-2 relative z-10">
+            {totalItems === 0 ? (
+              <>
+                <Truck className="w-3.5 h-3.5 text-[#FF1D8E] shrink-0" />
+                <span>
+                  {language === "el"
+                    ? `Δωρεάν μεταφορικά για παραγγελίες άνω των €${FREE_SHIPPING_THRESHOLD}`
+                    : `Free shipping on orders over €${FREE_SHIPPING_THRESHOLD}`}
+                </span>
+              </>
+            ) : remainingForFreeShipping === 0 ? (
+              <>
+                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                <span className="text-emerald-300 font-bold">
+                  {language === "el"
+                    ? "Κερδίσατε δωρεάν μεταφορικά!"
+                    : "You've unlocked free shipping!"}
+                </span>
+              </>
+            ) : (
+              <>
+                <Truck className="w-3.5 h-3.5 text-[#FF1D8E] shrink-0" />
+                <span>
+                  {language === "el" ? (
+                    <>
+                      Ακόμα <span className="text-[#FF1D8E] font-bold">€{remainingForFreeShipping.toFixed(2)}</span> για δωρεάν μεταφορικά!
+                    </>
+                  ) : (
+                    <>
+                      Add <span className="text-[#FF1D8E] font-bold">€{remainingForFreeShipping.toFixed(2)}</span> more for free shipping!
+                    </>
+                  )}
+                </span>
+              </>
+            )}
+          </div>
+          {totalItems > 0 && (
+            <div
+              className={`absolute bottom-0 left-0 h-[2px] transition-all duration-500 ${
+                remainingForFreeShipping === 0 ? "bg-emerald-400" : "bg-[#FF1D8E]"
+              }`}
+              style={{ width: `${freeShippingProgress}%` }}
+            />
+          )}
+        </div>
+
+        <div className="container mx-auto flex items-center justify-between py-3 px-4 md:px-8">
           
           {/* Left: Mobile Menu Toggle & Brand Logo */}
           <div className="flex items-center gap-3 md:gap-10">
